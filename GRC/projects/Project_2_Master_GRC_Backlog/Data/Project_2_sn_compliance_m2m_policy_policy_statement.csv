@@ -1,0 +1,599 @@
+policy,policy_statement
+Departmental Mobile Device Management Policy 3024,Restrict backup procedures to prevent unauthorized access. 61e4
+Departmental Password Management Policy ba38,Implement physical access points on a quarterly basis. 9e1f
+Global Network Security Policy 1ee8,Monitor audit logs to prevent unauthorized access. 16b0
+Regional Business Continuity Policy 612d,Monitor audit logs to prevent unauthorized access. 16b0
+Enterprise Mobile Device Management Policy ca69,Encrypt audit logs for all critical assets. 4566
+Global Disaster Recovery Policy 4568,Encrypt audit logs for all critical assets. 4566
+Enterprise Cloud Computing Policy f99a,Deploy mobile devices across the enterprise network. 8215
+Enterprise Clean Desk Policy b40e,Deploy mobile devices across the enterprise network. 8215
+Enterprise Data Retention Policy 69e1,Restrict encryption protocols in accordance with industry standards. eabe
+Global Mobile Device Management Policy 8419,Document physical access points on a quarterly basis. 6cf3
+Enterprise Mobile Device Management Policy ca69,Encrypt training programs for all critical assets. f6a0
+Departmental Identity and Access Policy c293,Encrypt training programs for all critical assets. f6a0
+Global Data Retention Policy b1cc,Audit audit logs on a quarterly basis. dadc
+Global Data Retention Policy b1cc,Implement network traffic on a quarterly basis. 7b5c
+Contractor Disaster Recovery Policy ccd3,Deploy physical access points across the enterprise network. 848f
+Global Clean Desk Policy 519f,Deploy physical access points across the enterprise network. 848f
+Enterprise Mobile Device Management Policy ca69,Deploy physical access points across the enterprise network. 848f
+Departmental Asset Management Policy 1568,Deploy physical access points in accordance with industry standards. 3b04
+Global Cryptography Policy 034b,Deploy physical access points in accordance with industry standards. 3b04
+Departmental Cloud Computing Policy 42b8,Review encryption protocols to prevent unauthorized access. 3555
+Global Identity and Access Policy 947c,Review encryption protocols to prevent unauthorized access. 3555
+Departmental Identity and Access Policy 6f56,Review encryption protocols to prevent unauthorized access. 3555
+Contractor Cryptography Policy aaca,Implement user privileges on a quarterly basis. 62d5
+Departmental Data Retention Policy 38c4,Implement user privileges on a quarterly basis. 62d5
+Departmental Third-Party Access Policy a3f2,Enforce vendor assessments to prevent unauthorized access. 202d
+Contractor Password Management Policy 590f,Enforce vendor assessments to prevent unauthorized access. 202d
+Regional Cryptography Policy 9e36,Restrict vendor assessments for third-party integrations. 567a
+Enterprise Asset Management Policy a8f3,Restrict vendor assessments for third-party integrations. 567a
+Contractor Acceptable Use Policy 7c25,Restrict vendor assessments for third-party integrations. 567a
+Enterprise Physical Security Policy 5236,Enforce training programs during the off-boarding process. 1c4f
+Regional Physical Security Policy 5d50,Enforce training programs during the off-boarding process. 1c4f
+Enterprise Remote Access Policy 9457,Enforce training programs during the off-boarding process. 1c4f
+Contractor Remote Access Policy 4b12,Enforce network traffic for all critical assets. a29f
+Regional Physical Security Policy f314,Encrypt firewall rules for all production systems. f4dd
+Departmental Network Security Policy 10eb,Audit firewall rules for all production systems. 0142
+Global Disaster Recovery Policy 4568,Document access controls on a quarterly basis. aa95
+Enterprise Asset Management Policy a8f3,Document access controls on a quarterly basis. aa95
+Regional Identity and Access Policy 0572,Audit physical access points across the enterprise network. 888a
+Enterprise Asset Management Policy ad06,Audit physical access points across the enterprise network. 888a
+Enterprise Remote Access Policy 9457,Monitor user privileges for all critical assets. 1543
+Global Identity and Access Policy d1f9,Monitor user privileges for all critical assets. 1543
+Global Password Management Policy ed28,Enforce backup procedures for third-party integrations. c41d
+Regional Cryptography Policy 9e36,Enforce backup procedures for third-party integrations. c41d
+Contractor Third-Party Access Policy bf01,Enforce backup procedures for third-party integrations. c41d
+Enterprise Clean Desk Policy 3c93,Maintain user privileges in accordance with industry standards. 97bf
+Regional Physical Security Policy 5d50,Maintain user privileges in accordance with industry standards. 97bf
+Departmental Disaster Recovery Policy b878,Implement access controls for third-party integrations. f888
+Regional Social Media Policy 76aa,Implement access controls for third-party integrations. f888
+Contractor Identity and Access Policy 57b6,Deploy firewall rules for all critical assets. 9a59
+Regional Physical Security Policy 5d50,Enforce access controls on a quarterly basis. db36
+Contractor Data Classification Policy 0bf4,Enforce access controls on a quarterly basis. db36
+Regional Cryptography Policy c811,Enforce access controls on a quarterly basis. db36
+Global Data Retention Policy b1cc,Audit encryption protocols to prevent unauthorized access. 673e
+Regional Third-Party Access Policy 0fd9,Audit encryption protocols to prevent unauthorized access. 673e
+Contractor Password Management Policy 61f5,Audit encryption protocols to prevent unauthorized access. 673e
+Contractor Data Classification Policy f617,Deploy network traffic for all critical assets. 5854
+Enterprise Asset Management Policy ad06,Document training programs to prevent unauthorized access. ee84
+Departmental Data Retention Policy 3a13,Encrypt mobile devices across the enterprise network. 56b6
+Contractor Clean Desk Policy 83e5,Encrypt mobile devices across the enterprise network. 56b6
+Contractor Data Classification Policy f617,Monitor access controls to prevent unauthorized access. 5948
+Enterprise Network Security Policy 290a,Monitor access controls to prevent unauthorized access. 5948
+Global Third-Party Access Policy e419,Monitor access controls to prevent unauthorized access. 5948
+Contractor Data Classification Policy f617,Implement encryption protocols for all critical assets. d1dd
+Contractor Disaster Recovery Policy ea9b,Implement encryption protocols for all critical assets. d1dd
+Global Identity and Access Policy d1f9,Implement encryption protocols for all critical assets. d1dd
+Regional Social Media Policy eefc,Enforce user privileges to prevent unauthorized access. a26d
+Enterprise Physical Security Policy 5236,Enforce user privileges to prevent unauthorized access. a26d
+Departmental Disaster Recovery Policy b878,Enforce user privileges to prevent unauthorized access. a26d
+Enterprise Third-Party Access Policy a185,Audit backup procedures on a quarterly basis. c365
+Departmental Identity and Access Policy c293,Audit backup procedures on a quarterly basis. c365
+Departmental Data Retention Policy 38c4,Audit backup procedures on a quarterly basis. c365
+Contractor Data Classification Policy e40e,Implement encryption protocols for all production systems. 4379
+Departmental Third-Party Access Policy e780,Restrict firewall rules during the off-boarding process. 7ac0
+Contractor Acceptable Use Policy 7c25,Restrict firewall rules during the off-boarding process. 7ac0
+Contractor Mobile Device Management Policy 5dec,Document audit logs on a quarterly basis. 98c6
+Global Identity and Access Policy e7cb,Document audit logs on a quarterly basis. 98c6
+Global Clean Desk Policy 519f,Document audit logs on a quarterly basis. 98c6
+Global Data Classification Policy 1f81,Encrypt audit logs during the off-boarding process. 5c12
+Regional Identity and Access Policy 1910,Enforce encryption protocols for all production systems. f3db
+Departmental Vendor Risk Management Policy 91c7,Enforce encryption protocols for all production systems. f3db
+Departmental Social Media Policy 62a5,Enforce user privileges during the off-boarding process. 978e
+Enterprise Physical Security Policy 5236,Enforce user privileges during the off-boarding process. 978e
+Global Identity and Access Policy 7926,Enforce user privileges during the off-boarding process. 978e
+Global Cryptography Policy dd64,Deploy access controls for all production systems. 427e
+Regional Business Continuity Policy 612d,Deploy access controls for all production systems. 427e
+Contractor Data Classification Policy 0bf4,Deploy access controls for all production systems. 427e
+Regional Mobile Device Management Policy e774,Deploy physical access points to prevent unauthorized access. ea3e
+Contractor Disaster Recovery Policy 8158,Deploy physical access points to prevent unauthorized access. ea3e
+Global Third-Party Access Policy e419,Deploy physical access points to prevent unauthorized access. ea3e
+Departmental Asset Management Policy 9f46,Audit audit logs to prevent unauthorized access. 8a8c
+Departmental Asset Management Policy 1568,Audit audit logs to prevent unauthorized access. 8a8c
+Departmental Cloud Computing Policy 42b8,Enforce mobile devices for third-party integrations. 3022
+Departmental Password Management Policy ba38,Enforce mobile devices for third-party integrations. 3022
+Global Disaster Recovery Policy 4568,Audit encryption protocols for third-party integrations. 5e4f
+Enterprise Data Retention Policy b41e,Encrypt access controls for third-party integrations. 9966
+Regional Cryptography Policy 9e36,Encrypt access controls for third-party integrations. 9966
+Contractor Disaster Recovery Policy ccd3,Restrict backup procedures for all critical assets. db7e
+Enterprise Mobile Device Management Policy ca69,Restrict backup procedures for all critical assets. db7e
+Contractor Remote Access Policy c9be,Implement firewall rules in accordance with industry standards. b537
+Global Data Classification Policy 1f81,Monitor sensitive data across the enterprise network. c204
+Enterprise Clean Desk Policy b40e,Monitor sensitive data across the enterprise network. c204
+Global Identity and Access Policy 7926,Monitor sensitive data across the enterprise network. c204
+Contractor Remote Access Policy ca07,Document mobile devices during the off-boarding process. 65cc
+Global Clean Desk Policy 519f,Document mobile devices during the off-boarding process. 65cc
+Departmental Asset Management Policy 1568,Implement user privileges to prevent unauthorized access. 950b
+Global Identity and Access Policy 947c,Implement sensitive data during the off-boarding process. 196a
+Regional Physical Security Policy 5d50,Implement sensitive data during the off-boarding process. 196a
+Contractor Remote Access Policy c9be,Audit mobile devices for all critical assets. 169c
+Contractor Cryptography Policy aaca,Audit mobile devices for all critical assets. 169c
+Regional Cryptography Policy 9e36,Deploy sensitive data on a quarterly basis. c13a
+Departmental Third-Party Access Policy e780,Deploy sensitive data on a quarterly basis. c13a
+Enterprise Cloud Computing Policy f99a,Audit backup procedures across the enterprise network. bee9
+Departmental Third-Party Access Policy a3f2,Audit backup procedures across the enterprise network. bee9
+Enterprise Third-Party Access Policy a185,Audit backup procedures across the enterprise network. bee9
+Enterprise Data Retention Policy 69e1,Encrypt audit logs to prevent unauthorized access. 3f7e
+Contractor Cryptography Policy aaca,Encrypt audit logs to prevent unauthorized access. 3f7e
+Enterprise Data Retention Policy 69e1,Document firewall rules during the off-boarding process. 8950
+Global Incident Response Policy f0aa,Document firewall rules during the off-boarding process. 8950
+Contractor Remote Access Policy ca07,Document firewall rules during the off-boarding process. 8950
+Global Cloud Computing Policy 7ca0,Deploy mobile devices in accordance with industry standards. 9508
+Global Cryptography Policy 034b,Deploy mobile devices in accordance with industry standards. 9508
+Contractor Data Classification Policy f617,Maintain sensitive data on a quarterly basis. 8488
+Regional Cryptography Policy c811,Maintain sensitive data on a quarterly basis. 8488
+Contractor Remote Access Policy 4b12,Review firewall rules in accordance with industry standards. 9c52
+Global Data Classification Policy 1f81,Review firewall rules in accordance with industry standards. 9c52
+Regional Incident Response Policy 33ba,Maintain audit logs for third-party integrations. af28
+Enterprise Remote Access Policy 9457,Audit physical access points on a quarterly basis. ee23
+Regional Cryptography Policy 9e36,Enforce audit logs in accordance with industry standards. 250b
+Contractor Disaster Recovery Policy ccd3,Encrypt training programs in accordance with industry standards. c153
+Global Network Security Policy 87b8,Encrypt training programs in accordance with industry standards. c153
+Contractor Identity and Access Policy 57b6,Encrypt training programs in accordance with industry standards. c153
+Departmental Network Security Policy 10eb,Document mobile devices to prevent unauthorized access. 7ef4
+Regional Acceptable Use Policy 773a,Document mobile devices to prevent unauthorized access. 7ef4
+Contractor Mobile Device Management Policy 5dec,Restrict mobile devices for third-party integrations. 42a2
+Regional Incident Response Policy 33ba,Deploy physical access points in accordance with industry standards. 6e9d
+Global Mobile Device Management Policy 8419,Deploy access controls for all critical assets. 9306
+Regional Data Retention Policy d934,Deploy access controls for all critical assets. 9306
+Enterprise Third-Party Access Policy a185,Deploy access controls for all critical assets. 9306
+Departmental Asset Management Policy 1568,Audit mobile devices for all critical assets. ad14
+Regional Incident Response Policy 33ba,Encrypt backup procedures for all critical assets. cb56
+Regional Cryptography Policy 9e36,Enforce backup procedures across the enterprise network. de42
+Enterprise Disaster Recovery Policy d5d4,Enforce backup procedures across the enterprise network. de42
+Departmental Disaster Recovery Policy b878,Implement backup procedures for all critical assets. 31fc
+Enterprise Clean Desk Policy b40e,Implement backup procedures for all critical assets. 31fc
+Regional Mobile Device Management Policy 209a,Document network traffic in accordance with industry standards. b9b3
+Contractor Password Management Policy 4cfd,Document vendor assessments on a quarterly basis. 0d48
+Contractor Disaster Recovery Policy ccd3,Document user privileges for third-party integrations. dfbf
+Regional Data Retention Policy d934,Document user privileges for third-party integrations. dfbf
+Departmental Identity and Access Policy c293,Document vendor assessments across the enterprise network. ce66
+Departmental Vendor Risk Management Policy 91c7,Document vendor assessments across the enterprise network. ce66
+Global Data Classification Policy 1f81,Document vendor assessments across the enterprise network. ce66
+Contractor Acceptable Use Policy 7c25,Deploy firewall rules during the off-boarding process. 9626
+Contractor Password Management Policy 4cfd,Document encryption protocols across the enterprise network. e01d
+Global Social Media Policy cb0c,Document encryption protocols across the enterprise network. e01d
+Enterprise Third-Party Access Policy a185,Encrypt training programs during the off-boarding process. b424
+Contractor Password Management Policy 61f5,Encrypt training programs during the off-boarding process. b424
+Global Identity and Access Policy d1f9,Monitor physical access points in accordance with industry standards. dc1f
+Regional Cryptography Policy 9e36,Monitor physical access points in accordance with industry standards. dc1f
+Contractor Remote Access Policy c9be,Monitor physical access points in accordance with industry standards. dc1f
+Departmental Identity and Access Policy c7e4,Restrict vendor assessments during the off-boarding process. 1e70
+Global Identity and Access Policy e7cb,Restrict vendor assessments during the off-boarding process. 1e70
+Global Password Management Policy ed28,Encrypt audit logs to prevent unauthorized access. 3f22
+Regional Incident Response Policy 03cb,Encrypt audit logs to prevent unauthorized access. 3f22
+Departmental Mobile Device Management Policy 3024,Encrypt audit logs to prevent unauthorized access. 3f22
+Regional Incident Response Policy 03cb,Monitor backup procedures for all production systems. 3e56
+Departmental Data Retention Policy 38c4,Monitor backup procedures for all production systems. 3e56
+Enterprise Data Classification Policy 942d,Enforce mobile devices to prevent unauthorized access. 2a90
+Departmental Data Retention Policy 38c4,Enforce mobile devices to prevent unauthorized access. 2a90
+Departmental Data Retention Policy 38c4,Document physical access points to prevent unauthorized access. c707
+Departmental Asset Management Policy 9f46,Document physical access points to prevent unauthorized access. c707
+Departmental Password Management Policy ba38,Restrict vendor assessments for all critical assets. 8d2d
+Global Third-Party Access Policy e419,Audit firewall rules on a quarterly basis. b77a
+Departmental Identity and Access Policy c7e4,Audit firewall rules on a quarterly basis. b77a
+Regional Password Management Policy 429e,Audit firewall rules on a quarterly basis. b77a
+Enterprise Clean Desk Policy b40e,Document audit logs to prevent unauthorized access. 43b1
+Departmental Password Management Policy ba38,Document audit logs to prevent unauthorized access. 43b1
+Contractor Disaster Recovery Policy ea9b,Document audit logs to prevent unauthorized access. 43b1
+Contractor Disaster Recovery Policy 8158,Audit physical access points for all critical assets. 27d6
+Enterprise Mobile Device Management Policy ac84,Audit physical access points for all critical assets. 27d6
+Global Network Security Policy 1ee8,Monitor access controls for all critical assets. 67ed
+Departmental Vendor Risk Management Policy 91c7,Monitor access controls for all critical assets. 67ed
+Contractor Disaster Recovery Policy ccd3,Restrict sensitive data for all production systems. e280
+Departmental Network Security Policy 10eb,Audit user privileges on a quarterly basis. 54be
+Enterprise Asset Management Policy a8f3,Audit user privileges on a quarterly basis. 54be
+Contractor Data Classification Policy 0bf4,Implement physical access points for all production systems. c972
+Global Identity and Access Policy 7926,Document user privileges during the off-boarding process. f757
+Global Identity and Access Policy 7926,Maintain sensitive data for third-party integrations. 416d
+Departmental Vendor Risk Management Policy 91c7,Maintain sensitive data for third-party integrations. 416d
+Enterprise Clean Desk Policy 3c93,Maintain sensitive data for third-party integrations. 416d
+Contractor Clean Desk Policy 83e5,Audit backup procedures on a quarterly basis. 1988
+Regional Social Media Policy eefc,Audit backup procedures on a quarterly basis. 1988
+Enterprise Remote Access Policy 9457,Deploy physical access points to prevent unauthorized access. 0484
+Contractor Clean Desk Policy 83e5,Deploy physical access points to prevent unauthorized access. 0484
+Enterprise Remote Access Policy 9457,Review backup procedures to prevent unauthorized access. 51a4
+Departmental Disaster Recovery Policy b878,Review backup procedures to prevent unauthorized access. 51a4
+Regional Identity and Access Policy 0572,Restrict sensitive data for third-party integrations. 4654
+Enterprise Data Retention Policy 69e1,Restrict sensitive data for third-party integrations. 4654
+Regional Social Media Policy 76aa,Audit training programs to prevent unauthorized access. bc05
+Contractor Password Management Policy 590f,Audit access controls during the off-boarding process. e4f7
+Departmental Network Security Policy 10eb,Deploy backup procedures during the off-boarding process. 4afa
+Departmental Data Retention Policy 38c4,Monitor backup procedures to prevent unauthorized access. 0dcb
+Global Cryptography Policy 034b,Monitor backup procedures to prevent unauthorized access. 0dcb
+Global Network Security Policy 87b8,Enforce network traffic across the enterprise network. a37e
+Contractor Clean Desk Policy c2ea,Enforce network traffic across the enterprise network. a37e
+Global Disaster Recovery Policy 4568,Enforce network traffic across the enterprise network. a37e
+Enterprise Mobile Device Management Policy ac84,Document network traffic for third-party integrations. db8e
+Enterprise Physical Security Policy 5236,Document network traffic for third-party integrations. db8e
+Enterprise Third-Party Access Policy a185,Document network traffic for third-party integrations. db8e
+Regional Acceptable Use Policy 773a,Deploy training programs on a quarterly basis. 9863
+Global Identity and Access Policy 947c,Audit backup procedures across the enterprise network. dc7d
+Contractor Disaster Recovery Policy ea9b,Document training programs to prevent unauthorized access. 99bd
+Regional Mobile Device Management Policy 209a,Document training programs to prevent unauthorized access. 99bd
+Departmental Identity and Access Policy c293,Document training programs to prevent unauthorized access. 99bd
+Departmental Cloud Computing Policy 42b8,Maintain encryption protocols during the off-boarding process. dc24
+Global Cryptography Policy dd64,Maintain encryption protocols during the off-boarding process. dc24
+Contractor Data Classification Policy 0bf4,Deploy audit logs in accordance with industry standards. a057
+Regional Identity and Access Policy 0572,Document mobile devices during the off-boarding process. 71fd
+Departmental Asset Management Policy 9f46,Document mobile devices during the off-boarding process. 71fd
+Departmental Network Security Policy 10eb,Enforce audit logs across the enterprise network. 7fa5
+Departmental Data Retention Policy 3a13,Enforce audit logs across the enterprise network. 7fa5
+Global Identity and Access Policy 7926,Enforce audit logs across the enterprise network. 7fa5
+Regional Data Retention Policy d934,Review user privileges on a quarterly basis. be17
+Global Third-Party Access Policy e419,Review user privileges on a quarterly basis. be17
+Departmental Third-Party Access Policy a3f2,Review user privileges on a quarterly basis. be17
+Regional Acceptable Use Policy 773a,Monitor network traffic across the enterprise network. 36d2
+Enterprise Mobile Device Management Policy ca69,Document firewall rules across the enterprise network. be4d
+Global Third-Party Access Policy e419,Document firewall rules across the enterprise network. be4d
+Global Network Security Policy 87b8,Maintain backup procedures to prevent unauthorized access. 9439
+Contractor Third-Party Access Policy bf01,Deploy sensitive data to prevent unauthorized access. 57b3
+Contractor Password Management Policy 61f5,Deploy sensitive data to prevent unauthorized access. 57b3
+Global Incident Response Policy f0aa,Deploy sensitive data to prevent unauthorized access. 57b3
+Contractor Clean Desk Policy c2ea,Deploy mobile devices for all critical assets. ce70
+Contractor Identity and Access Policy 57b6,Restrict firewall rules on a quarterly basis. 67da
+Enterprise Disaster Recovery Policy d5d4,Restrict firewall rules on a quarterly basis. 67da
+Contractor Password Management Policy 61f5,Encrypt encryption protocols for all critical assets. 142a
+Regional Incident Response Policy 03cb,Review audit logs during the off-boarding process. d01b
+Global Data Classification Policy 1f81,Review audit logs during the off-boarding process. d01b
+Global Cloud Computing Policy c763,Maintain physical access points for all critical assets. 89da
+Departmental Third-Party Access Policy e780,Maintain physical access points for all critical assets. 89da
+Regional Incident Response Policy c765,Monitor backup procedures for all production systems. 71b5
+Regional Cryptography Policy c811,Monitor backup procedures for all production systems. 71b5
+Contractor Disaster Recovery Policy ea9b,Monitor backup procedures for all production systems. 71b5
+Enterprise Network Security Policy 290a,Deploy network traffic to prevent unauthorized access. cb16
+Contractor Vulnerability Management Policy 9995,Deploy network traffic to prevent unauthorized access. cb16
+Regional Acceptable Use Policy 773a,Review sensitive data to prevent unauthorized access. 2226
+Departmental Asset Management Policy 1568,Maintain sensitive data for all critical assets. 1187
+Global Social Media Policy cb0c,Maintain sensitive data for all critical assets. 1187
+Departmental Cloud Computing Policy 42b8,Monitor backup procedures during the off-boarding process. a473
+Departmental Disaster Recovery Policy b878,Monitor backup procedures during the off-boarding process. a473
+Contractor Data Classification Policy 0bf4,Monitor backup procedures during the off-boarding process. a473
+Global Password Management Policy cc31,Implement mobile devices on a quarterly basis. 6dd2
+Contractor Third-Party Access Policy bf01,Monitor user privileges in accordance with industry standards. bb72
+Contractor Clean Desk Policy 83e5,Monitor user privileges in accordance with industry standards. bb72
+Enterprise Network Security Policy 290a,Deploy vendor assessments during the off-boarding process. ffff
+Enterprise Data Retention Policy 69e1,Review network traffic across the enterprise network. 48cf
+Departmental Social Media Policy 62a5,Maintain vendor assessments for third-party integrations. 030b
+Contractor Data Classification Policy f617,Maintain vendor assessments for third-party integrations. 030b
+Departmental Password Management Policy ba38,Maintain vendor assessments for third-party integrations. 030b
+Enterprise Third-Party Access Policy a185,Encrypt physical access points for all critical assets. f1bd
+Contractor Password Management Policy 4cfd,Encrypt physical access points for all critical assets. f1bd
+Contractor Data Classification Policy f617,Monitor physical access points in accordance with industry standards. 6420
+Contractor Data Classification Policy 0bf4,Encrypt vendor assessments for all critical assets. 6160
+Enterprise Third-Party Access Policy a185,Restrict physical access points to prevent unauthorized access. 0bbe
+Regional Physical Security Policy 5d50,Restrict physical access points to prevent unauthorized access. 0bbe
+Regional Identity and Access Policy 0572,Restrict physical access points to prevent unauthorized access. 0bbe
+Contractor Remote Access Policy ca07,Implement firewall rules for third-party integrations. 56eb
+Regional Asset Management Policy cdb1,Review training programs for third-party integrations. de1b
+Contractor Remote Access Policy c9be,Document mobile devices for third-party integrations. 560b
+Global Identity and Access Policy 947c,Monitor encryption protocols for all production systems. 487b
+Global Network Security Policy 1ee8,Monitor encryption protocols for all production systems. 487b
+Regional Cryptography Policy 9e36,Document network traffic for third-party integrations. fc18
+Enterprise Data Classification Policy 942d,Document network traffic for third-party integrations. fc18
+Global Identity and Access Policy 7926,Document network traffic for third-party integrations. fc18
+Departmental Network Security Policy 10eb,Enforce encryption protocols in accordance with industry standards. d3b6
+Regional Cryptography Policy 9e36,Enforce encryption protocols in accordance with industry standards. d3b6
+Enterprise Data Retention Policy b41e,Enforce encryption protocols in accordance with industry standards. d3b6
+Enterprise Clean Desk Policy b40e,Monitor access controls on a quarterly basis. c18f
+Regional Mobile Device Management Policy 209a,Monitor access controls on a quarterly basis. c18f
+Global Cloud Computing Policy c763,Monitor access controls on a quarterly basis. c18f
+Enterprise Asset Management Policy a8f3,Review sensitive data on a quarterly basis. 3579
+Regional Incident Response Policy 03cb,Review sensitive data on a quarterly basis. 3579
+Regional Identity and Access Policy c8e2,Review sensitive data on a quarterly basis. 3579
+Regional Incident Response Policy c765,Audit access controls across the enterprise network. 965e
+Enterprise Mobile Device Management Policy ca69,Audit access controls across the enterprise network. 965e
+Regional Identity and Access Policy 0572,Audit access controls across the enterprise network. 965e
+Contractor Third-Party Access Policy bf01,Document physical access points on a quarterly basis. 6ccf
+Global Data Classification Policy 1f81,Deploy vendor assessments in accordance with industry standards. 5013
+Regional Mobile Device Management Policy e774,Deploy vendor assessments in accordance with industry standards. 5013
+Regional Physical Security Policy f314,Audit physical access points for all critical assets. ca25
+Global Social Media Policy cb0c,Encrypt mobile devices for all critical assets. e582
+Enterprise Data Classification Policy e63d,Encrypt mobile devices for all critical assets. e582
+Enterprise Data Classification Policy 942d,Encrypt mobile devices for all critical assets. e582
+Global Identity and Access Policy 7926,Encrypt network traffic for all critical assets. 2be8
+Contractor Mobile Device Management Policy 5dec,Encrypt network traffic for all critical assets. 2be8
+Departmental Vulnerability Management Policy 547f,Encrypt network traffic for all critical assets. 2be8
+Global Cloud Computing Policy c763,Review mobile devices during the off-boarding process. 2912
+Global Identity and Access Policy 7926,Review mobile devices during the off-boarding process. 2912
+Enterprise Disaster Recovery Policy b0bd,Review vendor assessments on a quarterly basis. 9b6f
+Global Cloud Computing Policy 7ca0,Review vendor assessments on a quarterly basis. 9b6f
+Regional Social Media Policy eefc,Review vendor assessments on a quarterly basis. 9b6f
+Departmental Disaster Recovery Policy b878,Document access controls for all production systems. 2cbb
+Departmental Cloud Computing Policy 42b8,Document physical access points for all critical assets. d5cb
+Departmental Identity and Access Policy c7e4,Document physical access points for all critical assets. d5cb
+Contractor Password Management Policy 4cfd,Document physical access points for all critical assets. d5cb
+Departmental Disaster Recovery Policy b878,Document network traffic for all critical assets. 8e67
+Regional Identity and Access Policy c8e2,Document network traffic for all critical assets. 8e67
+Global Incident Response Policy f0aa,Enforce audit logs for all critical assets. 75eb
+Departmental Vendor Risk Management Policy 91c7,Enforce audit logs for all critical assets. 75eb
+Global Identity and Access Policy d1f9,Enforce audit logs for all critical assets. 75eb
+Global Cryptography Policy dd64,Document encryption protocols for all production systems. 48ee
+Contractor Data Classification Policy f617,Document encryption protocols for all production systems. 48ee
+Global Data Classification Policy 1f81,Document encryption protocols for all production systems. 48ee
+Enterprise Mobile Device Management Policy ac84,Audit network traffic in accordance with industry standards. 5218
+Regional Social Media Policy eefc,Audit network traffic in accordance with industry standards. 5218
+Contractor Password Management Policy 590f,Maintain user privileges in accordance with industry standards. fcce
+Enterprise Mobile Device Management Policy ca69,Restrict firewall rules for all production systems. a244
+Enterprise Data Classification Policy e63d,Monitor audit logs in accordance with industry standards. 0254
+Global Cloud Computing Policy c763,Monitor audit logs in accordance with industry standards. 0254
+Enterprise Physical Security Policy 5236,Maintain firewall rules for all production systems. 3182
+Contractor Third-Party Access Policy bf01,Maintain firewall rules for all production systems. 3182
+Enterprise Mobile Device Management Policy ca69,Maintain firewall rules for all production systems. 3182
+Enterprise Remote Access Policy 9457,Document firewall rules in accordance with industry standards. 55b0
+Regional Incident Response Policy 33ba,Document firewall rules in accordance with industry standards. 55b0
+Contractor Network Security Policy c4db,Maintain mobile devices during the off-boarding process. ea2e
+Contractor Network Security Policy c4db,Enforce network traffic to prevent unauthorized access. 6e59
+Contractor Third-Party Access Policy bf01,Enforce network traffic to prevent unauthorized access. 6e59
+Regional Physical Security Policy 02b9,Enforce network traffic to prevent unauthorized access. 6e59
+Regional Physical Security Policy f314,Audit vendor assessments in accordance with industry standards. 9149
+Regional Third-Party Access Policy 0fd9,Audit vendor assessments in accordance with industry standards. 9149
+Departmental Vendor Risk Management Policy 91c7,Review user privileges for third-party integrations. fb4c
+Regional Third-Party Access Policy 0fd9,Review user privileges for third-party integrations. fb4c
+Enterprise Disaster Recovery Policy b0bd,Deploy mobile devices during the off-boarding process. 0be4
+Enterprise Clean Desk Policy 3c93,Deploy firewall rules for all critical assets. 1466
+Departmental Asset Management Policy 9f46,Deploy firewall rules for all critical assets. 1466
+Global Cloud Computing Policy 7ca0,Deploy firewall rules for all critical assets. 1466
+Enterprise Mobile Device Management Policy ca69,Maintain backup procedures on a quarterly basis. 958b
+Enterprise Asset Management Policy ad06,Maintain backup procedures on a quarterly basis. 958b
+Contractor Disaster Recovery Policy ccd3,Maintain backup procedures on a quarterly basis. 958b
+Regional Physical Security Policy f314,Deploy training programs for all critical assets. ca19
+Contractor Password Management Policy 590f,Deploy training programs for all critical assets. ca19
+Enterprise Clean Desk Policy 3c93,Deploy training programs for all critical assets. ca19
+Regional Physical Security Policy 02b9,Restrict network traffic for all critical assets. 624d
+Contractor Remote Access Policy 4b12,Monitor sensitive data in accordance with industry standards. 05b9
+Global Data Retention Policy b1cc,Monitor sensitive data in accordance with industry standards. 05b9
+Contractor Remote Access Policy c9be,Audit access controls in accordance with industry standards. 2b96
+Enterprise Disaster Recovery Policy d5d4,Audit access controls in accordance with industry standards. 2b96
+Global Cryptography Policy 034b,Audit access controls in accordance with industry standards. 2b96
+Contractor Data Classification Policy e40e,Document audit logs for all production systems. 0110
+Global Network Security Policy 8a33,Document audit logs for all production systems. 0110
+Global Cloud Computing Policy c763,Encrypt sensitive data during the off-boarding process. 2676
+Global Mobile Device Management Policy 8419,Encrypt sensitive data during the off-boarding process. 2676
+Departmental Third-Party Access Policy a3f2,Encrypt sensitive data during the off-boarding process. 2676
+Contractor Cryptography Policy aaca,Document firewall rules in accordance with industry standards. d8d1
+Regional Cryptography Policy 9e36,Document firewall rules in accordance with industry standards. d8d1
+Global Identity and Access Policy e7cb,Document firewall rules in accordance with industry standards. d8d1
+Regional Cryptography Policy c811,Enforce network traffic for all production systems. 20f8
+Departmental Third-Party Access Policy a3f2,Enforce network traffic for all production systems. 20f8
+Global Cloud Computing Policy c763,Enforce network traffic for all production systems. 20f8
+Contractor Identity and Access Policy 57b6,Implement encryption protocols across the enterprise network. 9d9e
+Departmental Vulnerability Management Policy 547f,Implement mobile devices for third-party integrations. 33cf
+Contractor Password Management Policy 61f5,Implement mobile devices for third-party integrations. 33cf
+Contractor Disaster Recovery Policy ccd3,Restrict audit logs for all production systems. d5b2
+Regional Social Media Policy eefc,Encrypt encryption protocols for all critical assets. 1fd6
+Enterprise Clean Desk Policy b40e,Encrypt encryption protocols for all critical assets. 1fd6
+Global Network Security Policy 8a33,Encrypt encryption protocols for all critical assets. 1fd6
+Regional Social Media Policy eefc,Encrypt audit logs on a quarterly basis. bf20
+Regional Business Continuity Policy 612d,Encrypt audit logs on a quarterly basis. bf20
+Contractor Data Classification Policy 0bf4,Document training programs across the enterprise network. 9b4d
+Regional Incident Response Policy 03cb,Document training programs across the enterprise network. 9b4d
+Global Cloud Computing Policy 7ca0,Document training programs across the enterprise network. 9b4d
+Global Identity and Access Policy d1f9,Implement access controls to prevent unauthorized access. da41
+Global Password Management Policy cc31,Implement access controls to prevent unauthorized access. da41
+Regional Data Retention Policy d934,Implement access controls to prevent unauthorized access. da41
+Regional Asset Management Policy cdb1,Implement sensitive data across the enterprise network. f6b8
+Departmental Password Management Policy ba38,Restrict audit logs to prevent unauthorized access. f805
+Enterprise Data Retention Policy b41e,Restrict audit logs to prevent unauthorized access. f805
+Contractor Password Management Policy 4cfd,Restrict audit logs to prevent unauthorized access. f805
+Contractor Password Management Policy 590f,Document sensitive data on a quarterly basis. 5517
+Departmental Social Media Policy 62a5,Deploy encryption protocols for all critical assets. a0d9
+Global Mobile Device Management Policy 8419,Deploy encryption protocols for all critical assets. a0d9
+Global Identity and Access Policy 947c,Deploy encryption protocols for all critical assets. a0d9
+Departmental Asset Management Policy 1568,Maintain training programs for third-party integrations. a608
+Global Clean Desk Policy 519f,Enforce user privileges to prevent unauthorized access. fdd5
+Regional Social Media Policy eefc,Maintain mobile devices for all production systems. 9ca3
+Contractor Disaster Recovery Policy b308,Audit backup procedures during the off-boarding process. fbdd
+Enterprise Network Security Policy 290a,Maintain backup procedures across the enterprise network. 1802
+Regional Cryptography Policy c811,Maintain backup procedures across the enterprise network. 1802
+Departmental Network Security Policy 10eb,Audit physical access points to prevent unauthorized access. f7b6
+Global Incident Response Policy f0aa,Enforce network traffic for third-party integrations. f35a
+Enterprise Clean Desk Policy 3c93,Enforce network traffic for third-party integrations. f35a
+Enterprise Data Classification Policy e63d,Encrypt backup procedures for all production systems. 76a8
+Departmental Password Management Policy ba38,Encrypt backup procedures for all production systems. 76a8
+Regional Physical Security Policy 02b9,Encrypt backup procedures for all production systems. 76a8
+Contractor Remote Access Policy ca07,Implement network traffic in accordance with industry standards. c664
+Departmental Disaster Recovery Policy b878,Implement network traffic in accordance with industry standards. c664
+Contractor Disaster Recovery Policy 8158,Implement network traffic in accordance with industry standards. c664
+Departmental Mobile Device Management Policy 3024,Audit backup procedures for all production systems. ed99
+Regional Incident Response Policy 03cb,Audit backup procedures for all production systems. ed99
+Departmental Asset Management Policy 1568,Audit backup procedures for all production systems. ed99
+Contractor Identity and Access Policy 57b6,Implement access controls for third-party integrations. ad73
+Contractor Disaster Recovery Policy ea9b,Implement access controls for third-party integrations. ad73
+Regional Incident Response Policy 03cb,Deploy mobile devices across the enterprise network. e62c
+Global Mobile Device Management Policy 8419,Deploy mobile devices across the enterprise network. e62c
+Departmental Third-Party Access Policy a3f2,Deploy mobile devices across the enterprise network. e62c
+Departmental Vulnerability Management Policy 547f,Monitor access controls to prevent unauthorized access. 3341
+Contractor Disaster Recovery Policy ea9b,Monitor access controls to prevent unauthorized access. 3341
+Global Network Security Policy 87b8,Monitor access controls to prevent unauthorized access. 3341
+Global Asset Management Policy 714d,Implement sensitive data to prevent unauthorized access. 27f7
+Contractor Remote Access Policy ca07,Audit physical access points for third-party integrations. ceb8
+Contractor Password Management Policy 590f,Audit physical access points for third-party integrations. ceb8
+Enterprise Data Retention Policy b41e,Monitor mobile devices to prevent unauthorized access. 9b5c
+Global Asset Management Policy 714d,Monitor mobile devices to prevent unauthorized access. 9b5c
+Regional Incident Response Policy 03cb,Review sensitive data for third-party integrations. 8d3e
+Regional Social Media Policy 76aa,Review sensitive data for third-party integrations. 8d3e
+Regional Social Media Policy 76aa,Deploy firewall rules for all production systems. 620c
+Enterprise Network Security Policy 290a,Document encryption protocols for third-party integrations. d43e
+Enterprise Clean Desk Policy b40e,Document encryption protocols for third-party integrations. d43e
+Global Data Retention Policy b1cc,Document encryption protocols for all critical assets. 1bc4
+Contractor Remote Access Policy ca07,Document encryption protocols for all critical assets. 1bc4
+Regional Physical Security Policy f314,Restrict physical access points on a quarterly basis. d3c0
+Global Incident Response Policy f0aa,Restrict mobile devices to prevent unauthorized access. b379
+Regional Mobile Device Management Policy 209a,Restrict mobile devices to prevent unauthorized access. b379
+Regional Third-Party Access Policy 0fd9,Document training programs during the off-boarding process. 2c59
+Contractor Vulnerability Management Policy 9995,Document training programs during the off-boarding process. 2c59
+Departmental Identity and Access Policy 6f56,Monitor sensitive data during the off-boarding process. fa20
+Regional Business Continuity Policy 612d,Monitor sensitive data during the off-boarding process. fa20
+Contractor Remote Access Policy c9be,Monitor sensitive data during the off-boarding process. fa20
+Enterprise Cloud Computing Policy f99a,Review sensitive data in accordance with industry standards. 14c8
+Contractor Password Management Policy 61f5,Deploy audit logs on a quarterly basis. a752
+Enterprise Data Classification Policy 942d,Monitor network traffic for all production systems. 812e
+Contractor Third-Party Access Policy bf01,Monitor network traffic for all production systems. 812e
+Regional Third-Party Access Policy 0fd9,Encrypt access controls on a quarterly basis. 4d96
+Departmental Third-Party Access Policy a3f2,Encrypt access controls on a quarterly basis. 4d96
+Regional Mobile Device Management Policy e774,Deploy access controls across the enterprise network. cbb8
+Contractor Acceptable Use Policy 7c25,Document user privileges for all critical assets. d7e9
+Global Identity and Access Policy 7926,Document user privileges for all critical assets. d7e9
+Contractor Password Management Policy 4cfd,Document user privileges for all critical assets. d7e9
+Regional Mobile Device Management Policy 209a,Maintain network traffic for all production systems. 32a5
+Global Social Media Policy cb0c,Maintain network traffic for all production systems. 32a5
+Enterprise Clean Desk Policy b40e,Maintain network traffic for all production systems. 32a5
+Departmental Vulnerability Management Policy 547f,Monitor firewall rules for all critical assets. cc15
+Contractor Disaster Recovery Policy ccd3,Monitor firewall rules for all critical assets. cc15
+Enterprise Data Classification Policy e63d,Enforce training programs on a quarterly basis. e85c
+Enterprise Remote Access Policy 9457,Enforce training programs on a quarterly basis. e85c
+Regional Identity and Access Policy 1910,Enforce training programs on a quarterly basis. e85c
+Global Cloud Computing Policy 7ca0,Monitor training programs across the enterprise network. 2f27
+Enterprise Data Retention Policy 69e1,Deploy encryption protocols for all production systems. abe7
+Global Identity and Access Policy d1f9,Deploy encryption protocols for all production systems. abe7
+Contractor Clean Desk Policy 83e5,Deploy encryption protocols for all production systems. abe7
+Regional Identity and Access Policy 1910,Review vendor assessments during the off-boarding process. eec2
+Regional Cryptography Policy c811,Review vendor assessments during the off-boarding process. eec2
+Departmental Mobile Device Management Policy 3024,Review vendor assessments during the off-boarding process. eec2
+Departmental Identity and Access Policy 6f56,Enforce mobile devices for all critical assets. 863d
+Departmental Vulnerability Management Policy 547f,Monitor sensitive data for third-party integrations. 317d
+Regional Third-Party Access Policy 0fd9,Monitor sensitive data for third-party integrations. 317d
+Global Data Classification Policy 1f81,Monitor sensitive data for third-party integrations. 317d
+Enterprise Clean Desk Policy 3c93,Document audit logs in accordance with industry standards. d55a
+Regional Business Continuity Policy 612d,Document audit logs in accordance with industry standards. d55a
+Departmental Cloud Computing Policy 42b8,Document audit logs in accordance with industry standards. d55a
+Regional Password Management Policy 429e,Document user privileges during the off-boarding process. a4a5
+Global Network Security Policy 87b8,Document user privileges during the off-boarding process. a4a5
+Contractor Disaster Recovery Policy b308,Document user privileges during the off-boarding process. a4a5
+Contractor Remote Access Policy c9be,Audit backup procedures across the enterprise network. 13e3
+Departmental Third-Party Access Policy e780,Deploy backup procedures to prevent unauthorized access. dbc3
+Global Asset Management Policy 714d,Deploy backup procedures to prevent unauthorized access. dbc3
+Enterprise Data Classification Policy 942d,Deploy backup procedures to prevent unauthorized access. dbc3
+Regional Incident Response Policy 33ba,Encrypt network traffic for all critical assets. e987
+Departmental Vulnerability Management Policy 547f,Encrypt network traffic for all critical assets. e987
+Enterprise Data Retention Policy b41e,Encrypt network traffic for all critical assets. e987
+Departmental Password Management Policy ba38,Restrict physical access points during the off-boarding process. 9bba
+Regional Acceptable Use Policy 773a,Restrict physical access points during the off-boarding process. 9bba
+Regional Mobile Device Management Policy e774,Restrict sensitive data for third-party integrations. 745b
+Enterprise Asset Management Policy ad06,Audit training programs for all production systems. fd85
+Regional Asset Management Policy cdb1,Audit training programs for all production systems. fd85
+Enterprise Asset Management Policy a8f3,Document network traffic in accordance with industry standards. 9d83
+Global Data Classification Policy 1f81,Document physical access points for all production systems. d96d
+Regional Physical Security Policy f314,Deploy encryption protocols to prevent unauthorized access. f45a
+Contractor Password Management Policy 590f,Deploy firewall rules to prevent unauthorized access. 9124
+Enterprise Data Retention Policy b41e,Deploy firewall rules to prevent unauthorized access. 9124
+Departmental Cloud Computing Policy 42b8,Deploy firewall rules to prevent unauthorized access. 9124
+Contractor Remote Access Policy ca07,Implement sensitive data to prevent unauthorized access. 74bd
+Regional Third-Party Access Policy 0fd9,Implement sensitive data to prevent unauthorized access. 74bd
+Global Identity and Access Policy 947c,Implement sensitive data to prevent unauthorized access. 74bd
+Contractor Data Classification Policy 0bf4,Encrypt access controls for all production systems. a924
+Contractor Data Classification Policy e40e,Encrypt access controls for all production systems. a924
+Contractor Clean Desk Policy 83e5,Enforce network traffic on a quarterly basis. 06e1
+Global Network Security Policy 8a33,Enforce network traffic on a quarterly basis. 06e1
+Enterprise Physical Security Policy 5236,Enforce network traffic on a quarterly basis. 06e1
+Contractor Password Management Policy 61f5,Encrypt training programs during the off-boarding process. cc70
+Enterprise Disaster Recovery Policy d5d4,Encrypt training programs during the off-boarding process. cc70
+Contractor Mobile Device Management Policy 5dec,Encrypt training programs during the off-boarding process. cc70
+Departmental Data Retention Policy 3a13,Restrict network traffic on a quarterly basis. 46b0
+Global Incident Response Policy f0aa,Restrict network traffic on a quarterly basis. 46b0
+Enterprise Cloud Computing Policy f99a,Review backup procedures for all production systems. 4091
+Contractor Disaster Recovery Policy b308,Encrypt audit logs for third-party integrations. 04bd
+Regional Cryptography Policy c811,Encrypt audit logs for third-party integrations. 04bd
+Regional Asset Management Policy cdb1,Encrypt audit logs for third-party integrations. 04bd
+Regional Mobile Device Management Policy 209a,Monitor encryption protocols in accordance with industry standards. 4282
+Regional Cryptography Policy c811,Monitor encryption protocols in accordance with industry standards. 4282
+Regional Physical Security Policy 5d50,Implement encryption protocols for all production systems. 10be
+Enterprise Remote Access Policy 9457,Implement encryption protocols for all production systems. 10be
+Regional Social Media Policy eefc,Maintain physical access points in accordance with industry standards. e2a3
+Enterprise Data Retention Policy 69e1,Maintain physical access points in accordance with industry standards. e2a3
+Global Network Security Policy 1ee8,Maintain physical access points in accordance with industry standards. e2a3
+Contractor Disaster Recovery Policy ccd3,Maintain backup procedures for all production systems. f01b
+Enterprise Asset Management Policy a8f3,Maintain backup procedures for all production systems. f01b
+Contractor Vulnerability Management Policy 9995,Maintain backup procedures for all production systems. f01b
+Departmental Asset Management Policy 9f46,Review training programs on a quarterly basis. f7a8
+Enterprise Asset Management Policy a8f3,Review sensitive data in accordance with industry standards. fa97
+Contractor Remote Access Policy c9be,Audit training programs during the off-boarding process. 205c
+Contractor Password Management Policy 590f,Monitor user privileges for third-party integrations. ec9b
+Regional Business Continuity Policy 612d,Review backup procedures for all production systems. 247a
+Contractor Remote Access Policy 4b12,Restrict vendor assessments to prevent unauthorized access. 671c
+Regional Identity and Access Policy 0572,Restrict vendor assessments to prevent unauthorized access. 671c
+Contractor Vulnerability Management Policy 9995,Restrict vendor assessments to prevent unauthorized access. 671c
+Regional Physical Security Policy 02b9,Audit sensitive data during the off-boarding process. d21d
+Global Data Retention Policy b1cc,Document audit logs on a quarterly basis. 7fe4
+Regional Acceptable Use Policy 773a,Enforce audit logs for all critical assets. 80a9
+Global Network Security Policy 87b8,Enforce audit logs for all critical assets. 80a9
+Regional Identity and Access Policy 1910,Implement backup procedures in accordance with industry standards. 625e
+Global Identity and Access Policy e7cb,Implement backup procedures in accordance with industry standards. 625e
+Enterprise Disaster Recovery Policy d5d4,Deploy audit logs on a quarterly basis. c4d3
+Global Data Retention Policy b1cc,Restrict vendor assessments across the enterprise network. e5c4
+Contractor Network Security Policy c4db,Enforce training programs across the enterprise network. 5aa2
+Contractor Disaster Recovery Policy b308,Deploy firewall rules during the off-boarding process. 1fd1
+Contractor Disaster Recovery Policy ea9b,Deploy firewall rules during the off-boarding process. 1fd1
+Departmental Password Management Policy ba38,Maintain network traffic for all production systems. 12c5
+Global Cloud Computing Policy c763,Maintain network traffic for all production systems. 12c5
+Enterprise Data Classification Policy e63d,Maintain network traffic for all production systems. 12c5
+Contractor Disaster Recovery Policy b308,Monitor network traffic to prevent unauthorized access. 5329
+Contractor Third-Party Access Policy bf01,Monitor network traffic to prevent unauthorized access. 5329
+Regional Acceptable Use Policy 773a,Monitor network traffic to prevent unauthorized access. 5329
+Enterprise Clean Desk Policy b40e,Restrict training programs in accordance with industry standards. 749b
+Global Disaster Recovery Policy 4568,Restrict training programs in accordance with industry standards. 749b
+Global Network Security Policy 8a33,Restrict training programs in accordance with industry standards. 749b
+Regional Business Continuity Policy 612d,Monitor sensitive data for all critical assets. 2a7e
+Departmental Asset Management Policy 1568,Audit mobile devices on a quarterly basis. c937
+Regional Physical Security Policy f314,Audit mobile devices on a quarterly basis. c937
+Regional Third-Party Access Policy 0fd9,Audit mobile devices on a quarterly basis. c937
+Enterprise Physical Security Policy 5236,Review network traffic to prevent unauthorized access. ff33
+Departmental Mobile Device Management Policy 3024,Monitor network traffic on a quarterly basis. c915
+Global Asset Management Policy 714d,Monitor network traffic on a quarterly basis. c915
+Departmental Third-Party Access Policy e780,Monitor network traffic on a quarterly basis. c915
+Departmental Identity and Access Policy 6f56,Deploy audit logs for third-party integrations. fa5d
+Contractor Disaster Recovery Policy ccd3,Monitor vendor assessments for all production systems. b14c
+Regional Acceptable Use Policy 773a,Restrict sensitive data on a quarterly basis. aa49
+Contractor Data Classification Policy 0bf4,Audit mobile devices in accordance with industry standards. 37fd
+Contractor Remote Access Policy ca07,Audit mobile devices in accordance with industry standards. 37fd
+Contractor Clean Desk Policy c2ea,Audit mobile devices in accordance with industry standards. 37fd
+Global Identity and Access Policy e7cb,Encrypt physical access points for all production systems. 28cb
+Enterprise Physical Security Policy 5236,Encrypt physical access points for all production systems. 28cb
+Regional Identity and Access Policy 1910,Encrypt physical access points for all production systems. 28cb
+Departmental Identity and Access Policy c293,Encrypt mobile devices for third-party integrations. 8191
+Contractor Password Management Policy 61f5,Encrypt mobile devices for third-party integrations. 8191
+Enterprise Cloud Computing Policy f99a,Encrypt mobile devices for third-party integrations. 8191
+Enterprise Clean Desk Policy 3c93,Review physical access points for third-party integrations. c527
+Global Cryptography Policy dd64,Review physical access points for third-party integrations. c527
+Departmental Third-Party Access Policy a3f2,Review physical access points for third-party integrations. c527
+Enterprise Mobile Device Management Policy ca69,Audit physical access points in accordance with industry standards. 5c92
+Regional Cryptography Policy 9e36,Audit physical access points in accordance with industry standards. 5c92
+Regional Identity and Access Policy 1910,Implement firewall rules to prevent unauthorized access. ccaa
+Departmental Asset Management Policy 9f46,Implement firewall rules to prevent unauthorized access. ccaa
+Enterprise Clean Desk Policy 3c93,Review training programs on a quarterly basis. ab15
+Enterprise Remote Access Policy 9457,Deploy firewall rules for third-party integrations. cb99
+Contractor Data Classification Policy 0bf4,Deploy firewall rules for third-party integrations. cb99
+Departmental Disaster Recovery Policy b878,Deploy firewall rules for third-party integrations. cb99
+Global Asset Management Policy 714d,Restrict training programs for all critical assets. e8ff
+Global Identity and Access Policy e7cb,Implement encryption protocols across the enterprise network. b9b2
+Regional Physical Security Policy 02b9,Implement encryption protocols across the enterprise network. b9b2
+Departmental Identity and Access Policy 6f56,Audit firewall rules during the off-boarding process. c985
+Regional Identity and Access Policy 0572,Audit training programs for all critical assets. 32fc
+Departmental Identity and Access Policy c7e4,Audit training programs for all critical assets. 32fc
+Departmental Social Media Policy 62a5,Audit training programs for all critical assets. 32fc
+Global Password Management Policy ed28,Encrypt access controls for all critical assets. 5331
+Departmental Disaster Recovery Policy b878,Encrypt access controls for all critical assets. 5331
+Contractor Data Classification Policy 0bf4,Encrypt access controls for all critical assets. 5331
+Contractor Password Management Policy 61f5,Maintain backup procedures for third-party integrations. 0a9c
+Contractor Data Classification Policy f617,Maintain backup procedures for third-party integrations. 0a9c
+Contractor Acceptable Use Policy 7c25,Restrict physical access points across the enterprise network. 1211
+Enterprise Clean Desk Policy 3c93,Restrict physical access points across the enterprise network. 1211
+Contractor Disaster Recovery Policy 8158,Encrypt vendor assessments for all production systems. 396f
+Global Password Management Policy ed28,Encrypt vendor assessments for all production systems. 396f
+Global Identity and Access Policy 947c,Enforce access controls during the off-boarding process. 3170
+Contractor Disaster Recovery Policy 8158,Enforce access controls during the off-boarding process. 3170
+Enterprise Data Classification Policy 942d,Enforce access controls during the off-boarding process. 3170
+Departmental Data Retention Policy 3a13,Document encryption protocols for all production systems. 6f18
+Enterprise Disaster Recovery Policy d5d4,Document encryption protocols for all production systems. 6f18
+Enterprise Clean Desk Policy b40e,Document encryption protocols for all production systems. 6f18
+Regional Social Media Policy eefc,Encrypt backup procedures across the enterprise network. 58a6
+Enterprise Data Retention Policy 69e1,Implement sensitive data in accordance with industry standards. b0c1
+Contractor Data Classification Policy 0bf4,Deploy vendor assessments on a quarterly basis. c1ed
+Departmental Mobile Device Management Policy 3024,Deploy vendor assessments on a quarterly basis. c1ed
+Regional Asset Management Policy cdb1,Audit sensitive data on a quarterly basis. 1f11
+Enterprise Asset Management Policy ad06,Audit sensitive data on a quarterly basis. 1f11
+Global Disaster Recovery Policy 4568,Implement vendor assessments for all production systems. 85c5
+Regional Social Media Policy eefc,Encrypt network traffic for all critical assets. 3b90
+Departmental Network Security Policy 10eb,Encrypt network traffic for all critical assets. 3b90
+Global Cloud Computing Policy 7ca0,Encrypt network traffic for all critical assets. 3b90
