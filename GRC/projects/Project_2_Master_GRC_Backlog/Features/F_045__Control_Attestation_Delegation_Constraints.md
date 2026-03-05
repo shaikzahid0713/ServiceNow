@@ -1,6 +1,6 @@
 # F-045  Control Attestation Delegation Constraints
 
-🔗 **Related Story:** [STRY001045](../Stories/STRY001045.md)
+🔗 **Related Story:** [STRY001045](../Stories/STRY001045/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Prevent managers from delegating Attestations "downward" to their direct reports. Delegation is only allowed laterally or upward.

@@ -1,6 +1,6 @@
 # F-011  Rehire Entity Reactivation   History Stitching
 
-🔗 **Related Story:** [STRY001011](../Stories/STRY001011.md)
+🔗 **Related Story:** [STRY001011](../Stories/STRY001011/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When a user is rehired (new `sys_user` record but same Employee ID), find their old retired Entity, reactivate it, and remap it to the new `sys_user` to preserve historical audit data.

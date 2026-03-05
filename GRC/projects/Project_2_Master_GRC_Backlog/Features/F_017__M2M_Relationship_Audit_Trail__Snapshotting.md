@@ -1,6 +1,6 @@
 # F-017  M2M Relationship Audit Trail  Snapshotting
 
-🔗 **Related Story:** [STRY001017](../Stories/STRY001017.md)
+🔗 **Related Story:** [STRY001017](../Stories/STRY001017/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** ServiceNow does not track history well on M2M tables. Build a custom log table that captures exactly when an Entity was added or removed from an Entity Type.

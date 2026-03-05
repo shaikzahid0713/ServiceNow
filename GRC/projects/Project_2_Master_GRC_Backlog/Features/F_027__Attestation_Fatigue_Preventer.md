@@ -1,6 +1,6 @@
 # F-027  Attestation Fatigue Preventer
 
-🔗 **Related Story:** [STRY001027](../Stories/STRY001027.md)
+🔗 **Related Story:** [STRY001027](../Stories/STRY001027/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee receives more than 5 control attestations in a week, bundle them into a single custom task, suspending the individual attestations until the bundle is complete.

@@ -1,6 +1,6 @@
 # F-024  Entity Class Rule Override Logging
 
-🔗 **Related Story:** [STRY001024](../Stories/STRY001024.md)
+🔗 **Related Story:** [STRY001024](../Stories/STRY001024/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an admin manually changes an Entity's Class, differing from what the Entity Class Rule dictates, log an exception.

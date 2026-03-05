@@ -1,6 +1,6 @@
 # F-014  Entity Filter Performance Guardrail
 
-🔗 **Related Story:** [STRY001014](../Stories/STRY001014.md)
+🔗 **Related Story:** [STRY001014](../Stories/STRY001014/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Abort the creation of an Entity Filter (`sn_grc_enrichment_query`) if the preview count exceeds 50,000 records, logging a warning event.

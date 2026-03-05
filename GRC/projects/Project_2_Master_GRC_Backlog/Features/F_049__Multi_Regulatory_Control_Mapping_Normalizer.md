@@ -1,6 +1,6 @@
 # F-049  Multi Regulatory Control Mapping Normalizer
 
-🔗 **Related Story:** [STRY001049](../Stories/STRY001049.md)
+🔗 **Related Story:** [STRY001049](../Stories/STRY001049/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a single control satisfies HIPAA, SOC2, and ISO, the attestation UI must display exactly which regulations this satisfies to the user.

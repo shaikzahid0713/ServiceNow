@@ -1,6 +1,6 @@
 # F-023  Departmental Risk Aggregation Metric
 
-🔗 **Related Story:** [STRY001023](../Stories/STRY001023.md)
+🔗 **Related Story:** [STRY001023](../Stories/STRY001023/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Create a scheduled job that sums the risk scores of all Employee Entities in a Department and stamps it on a custom field on the `cmn_department` table.

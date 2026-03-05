@@ -1,6 +1,6 @@
 # F-033  Control Objective Exclusivity Rules
 
-🔗 **Related Story:** [STRY001033](../Stories/STRY001033.md)
+🔗 **Related Story:** [STRY001033](../Stories/STRY001033/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Ensure an employee Entity is never assigned two mutually exclusive Control Objectives (e.g., "Must Use Windows" and "Must Use Mac").

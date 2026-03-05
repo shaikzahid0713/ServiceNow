@@ -1,6 +1,6 @@
 # F-002  Cross Entity Type Deduplication   Prioritization
 
-🔗 **Related Story:** [STRY001002](../Stories/STRY001002.md)
+🔗 **Related Story:** [STRY001002](../Stories/STRY001002/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** An employee might fall under "All Employees" and "IT Admins" Entity Types. Ensure they only get one generic IT Control, but retain specialized ones.

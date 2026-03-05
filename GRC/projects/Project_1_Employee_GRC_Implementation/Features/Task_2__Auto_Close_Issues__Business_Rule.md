@@ -1,3 +1,7 @@
+# 2  Auto Close Issues  Business Rule
+
+🔗 **Related Story:** [STRY100002](../Stories/STRY100002/index.md)
+
 # Task: 2: Auto-Close Issues (Business Rule)
 
 

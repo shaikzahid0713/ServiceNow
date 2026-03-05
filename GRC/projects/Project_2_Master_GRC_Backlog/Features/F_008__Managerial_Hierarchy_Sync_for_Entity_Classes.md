@@ -1,6 +1,6 @@
 # F-008  Managerial Hierarchy Sync for Entity Classes
 
-🔗 **Related Story:** [STRY001008](../Stories/STRY001008.md)
+🔗 **Related Story:** [STRY001008](../Stories/STRY001008/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a user is promoted to a "Manager" (i.e., they appear in someone else's `manager` field), auto-promote their Entity Class from "Employee" to "Management".

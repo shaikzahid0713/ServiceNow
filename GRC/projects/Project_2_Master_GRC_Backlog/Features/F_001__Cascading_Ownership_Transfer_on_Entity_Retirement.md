@@ -1,6 +1,6 @@
 # F-001  Cascading Ownership Transfer on Entity Retirement
 
-🔗 **Related Story:** [STRY001001](../Stories/STRY001001.md)
+🔗 **Related Story:** [STRY001001](../Stories/STRY001001/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When an Employee Entity is retired, identify if they are listed as the `owned_by` on any active Controls, Risks, or Issues. Auto-reassign these to their manager.

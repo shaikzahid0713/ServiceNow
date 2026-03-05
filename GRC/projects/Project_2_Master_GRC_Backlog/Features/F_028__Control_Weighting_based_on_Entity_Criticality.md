@@ -1,6 +1,6 @@
 # F-028  Control Weighting based on Entity Criticality
 
-🔗 **Related Story:** [STRY001028](../Stories/STRY001028.md)
+🔗 **Related Story:** [STRY001028](../Stories/STRY001028/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** A non-compliant control on a "High Criticality" VIP entity should penalize the overarching Policy Compliance Score 3x more than a standard employee.

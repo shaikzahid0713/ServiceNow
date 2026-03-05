@@ -1,6 +1,6 @@
 # F-019  Automated Entity Owner Delegation during PTO
 
-🔗 **Related Story:** [STRY001019](../Stories/STRY001019.md)
+🔗 **Related Story:** [STRY001019](../Stories/STRY001019/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee marks themselves as Out of Office in the core platform, temporarily route all GRC approvals/attestations to their delegate.

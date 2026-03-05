@@ -1,6 +1,6 @@
 # F-020  Location Based Entity Regulatory Mapping
 
-🔗 **Related Story:** [STRY001020](../Stories/STRY001020.md)
+🔗 **Related Story:** [STRY001020](../Stories/STRY001020/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee moves to the EU (Location change), automatically attach their Entity to the "GDPR Employees" Entity Type.

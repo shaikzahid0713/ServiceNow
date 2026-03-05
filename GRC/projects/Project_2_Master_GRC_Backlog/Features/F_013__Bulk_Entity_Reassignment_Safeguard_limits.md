@@ -1,6 +1,6 @@
 # F-013  Bulk Entity Reassignment Safeguard limits
 
-🔗 **Related Story:** [STRY001013](../Stories/STRY001013.md)
+🔗 **Related Story:** [STRY001013](../Stories/STRY001013/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Prevent any user from updating the "Owner" of more than 50 Entities at once via List Edit to prevent accidental mass-reassignments.

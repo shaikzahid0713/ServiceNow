@@ -1,6 +1,6 @@
 # F-026  Policy Exception SLA Escalation Matrix
 
-🔗 **Related Story:** [STRY001026](../Stories/STRY001026.md)
+🔗 **Related Story:** [STRY001026](../Stories/STRY001026/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a Policy Exception is awaiting approval for >5 days, auto-escalate it to the approver's manager. If >10 days, escalate to the CISO.

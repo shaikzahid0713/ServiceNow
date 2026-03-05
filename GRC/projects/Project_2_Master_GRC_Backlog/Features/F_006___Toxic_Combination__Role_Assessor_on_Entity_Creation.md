@@ -1,6 +1,6 @@
 # F-006   Toxic Combination  Role Assessor on Entity Creation
 
-🔗 **Related Story:** [STRY001006](../Stories/STRY001006.md)
+🔗 **Related Story:** [STRY001006](../Stories/STRY001006/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee Entity is created, evaluate their ServiceNow roles. If they hold both `user_admin` and `grc_admin`, flag the Entity with a "Segregation of Duties (SoD) Violation" custom field.

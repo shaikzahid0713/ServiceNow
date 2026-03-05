@@ -1,6 +1,6 @@
 # F-035  Continuous Monitoring Pre fetch Validator
 
-🔗 **Related Story:** [STRY001035](../Stories/STRY001035.md)
+🔗 **Related Story:** [STRY001035](../Stories/STRY001035/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Before a scheduled Indicator runs against an employee control, check if the employee's `sys_user` account is locked. If locked, skip the indicator execution to prevent false positives.

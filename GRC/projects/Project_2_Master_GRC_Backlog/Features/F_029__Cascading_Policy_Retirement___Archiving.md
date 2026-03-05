@@ -1,6 +1,6 @@
 # F-029  Cascading Policy Retirement   Archiving
 
-🔗 **Related Story:** [STRY001029](../Stories/STRY001029.md)
+🔗 **Related Story:** [STRY001029](../Stories/STRY001029/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When a Policy is retired, auto-retire all child Control Objectives and their generated Controls *unless* the Control Objective is shared by another active Policy.

@@ -1,6 +1,6 @@
 # F-036  Auto Draft Controls on Policy Revision
 
-🔗 **Related Story:** [STRY001036](../Stories/STRY001036.md)
+🔗 **Related Story:** [STRY001036](../Stories/STRY001036/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an active Policy is checked out and a new major version is published, all existing compliant Controls must revert to "Draft" state to be re-attested under the new rules.

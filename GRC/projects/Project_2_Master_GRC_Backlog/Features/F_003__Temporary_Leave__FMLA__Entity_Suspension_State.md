@@ -1,6 +1,6 @@
 # F-003  Temporary Leave  FMLA  Entity Suspension State
 
-🔗 **Related Story:** [STRY001003](../Stories/STRY001003.md)
+🔗 **Related Story:** [STRY001003](../Stories/STRY001003/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Instead of retiring entities when users go on temporary leave, introduce a "Suspended" state. Pause all SLA timers for their assigned GRC tasks.

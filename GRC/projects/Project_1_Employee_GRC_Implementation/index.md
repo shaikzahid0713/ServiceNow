@@ -36,12 +36,12 @@ graph TD
 
 ---
 
+## 📋 Agile Sprint Board
 
-## 📋 Project Feature & Task Index
-
-| Feature Name | Progress Status |
-| :--- | :--- |
-| [Task 1  Highlight VIP Employee Entities  Client Script   Script Include](Features/Task_1__Highlight_VIP_Employee_Entities__Client_Script___Script_Include.md) | ⚪ Not Started |
-| [Task 2  Auto Close Issues  Business Rule](Features/Task_2__Auto_Close_Issues__Business_Rule.md) | ⚪ Not Started |
-| [Task 3  Auto Log Risk Events  Flow Designer](Features/Task_3__Auto_Log_Risk_Events__Flow_Designer.md) | ⚪ Not Started |
-| [Task 4  Compliance Chaser Emails  Scheduled Job](Features/Task_4__Compliance_Chaser_Emails__Scheduled_Job.md) | ⚪ Not Started |
+## 🏃 Sprint 1: Custom UI and Server Scripts
+| Story ID | Feature Name | State | Story Points |
+| :--- | :--- | :--- | :--- |
+| [STRY100001](Stories/STRY100001/index.md) | [1  Highlight VIP Employee Entities  Client Script   Script Include](Features/Task_1__Highlight_VIP_Employee_Entities__Client_Script___Script_Include.md) | ⚪ To Do | 3 |
+| [STRY100002](Stories/STRY100002/index.md) | [2  Auto Close Issues  Business Rule](Features/Task_2__Auto_Close_Issues__Business_Rule.md) | ⚪ To Do | 3 |
+| [STRY100003](Stories/STRY100003/index.md) | [3  Auto Log Risk Events  Flow Designer](Features/Task_3__Auto_Log_Risk_Events__Flow_Designer.md) | ⚪ To Do | 3 |
+| [STRY100004](Stories/STRY100004/index.md) | [4  Compliance Chaser Emails  Scheduled Job](Features/Task_4__Compliance_Chaser_Emails__Scheduled_Job.md) | ⚪ To Do | 3 |

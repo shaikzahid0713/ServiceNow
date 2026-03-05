@@ -1,6 +1,6 @@
 # F-031  Evidence Validity Window Enforcer
 
-🔗 **Related Story:** [STRY001031](../Stories/STRY001031.md)
+🔗 **Related Story:** [STRY001031](../Stories/STRY001031/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Attached evidence on a Control is only "valid" for 90 days. A Scheduled Job must mark Controls as "Non-Compliant" if the youngest attachment is older than 90 days.

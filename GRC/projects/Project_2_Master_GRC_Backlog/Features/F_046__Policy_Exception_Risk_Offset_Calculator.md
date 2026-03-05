@@ -1,6 +1,6 @@
 # F-046  Policy Exception Risk Offset Calculator
 
-🔗 **Related Story:** [STRY001046](../Stories/STRY001046.md)
+🔗 **Related Story:** [STRY001046](../Stories/STRY001046/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When an exception is granted, automatically increase the related Risk's inherent score by 10%.

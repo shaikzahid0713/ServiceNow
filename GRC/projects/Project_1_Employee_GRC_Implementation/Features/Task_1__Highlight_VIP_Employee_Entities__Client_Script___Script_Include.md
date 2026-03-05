@@ -1,3 +1,7 @@
+# 1  Highlight VIP Employee Entities  Client Script   Script Include
+
+🔗 **Related Story:** [STRY100001](../Stories/STRY100001/index.md)
+
 # Task: 1: Highlight VIP Employee Entities (Client Script + Script Include)
 
 

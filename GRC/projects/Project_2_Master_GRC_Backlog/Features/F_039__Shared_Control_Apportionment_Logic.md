@@ -1,6 +1,6 @@
 # F-039  Shared Control Apportionment Logic
 
-🔗 **Related Story:** [STRY001039](../Stories/STRY001039.md)
+🔗 **Related Story:** [STRY001039](../Stories/STRY001039/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a Control applies to a Department Entity, any compliance failure distributes a 5% penalty to all Employee Entities within that department.

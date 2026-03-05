@@ -1,6 +1,6 @@
 # F-040  Grace Period Enforcer for New Hire Controls
 
-🔗 **Related Story:** [STRY001040](../Stories/STRY001040.md)
+🔗 **Related Story:** [STRY001040](../Stories/STRY001040/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Controls generated for employees with a start date < 30 days ago are marked "Exempt - Grace Period" automatically.

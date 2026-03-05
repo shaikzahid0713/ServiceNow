@@ -1,6 +1,6 @@
 # F-048  Inherited Compliance Score Calculator
 
-🔗 **Related Story:** [STRY001048](../Stories/STRY001048.md)
+🔗 **Related Story:** [STRY001048](../Stories/STRY001048/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** An Employee's compliance score is a weighted average: 70% their own controls, 30% their department's controls.

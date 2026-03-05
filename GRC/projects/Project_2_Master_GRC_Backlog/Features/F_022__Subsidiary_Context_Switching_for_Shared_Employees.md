@@ -1,6 +1,6 @@
 # F-022  Subsidiary Context Switching for Shared Employees
 
-🔗 **Related Story:** [STRY001022](../Stories/STRY001022.md)
+🔗 **Related Story:** [STRY001022](../Stories/STRY001022/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** For employees working across two company codes, duplicate their Entities but append the company code to the name.

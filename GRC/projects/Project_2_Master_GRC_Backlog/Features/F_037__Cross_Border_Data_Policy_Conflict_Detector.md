@@ -1,6 +1,6 @@
 # F-037  Cross Border Data Policy Conflict Detector
 
-🔗 **Related Story:** [STRY001037](../Stories/STRY001037.md)
+🔗 **Related Story:** [STRY001037](../Stories/STRY001037/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee Entity is tagged "EU" and is assigned a Control linking to "US Data Storage", abort the Control creation and log an Issue.

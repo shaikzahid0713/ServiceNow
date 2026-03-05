@@ -1,6 +1,6 @@
 # F-005  Contractor Entity Expiration Engine
 
-🔗 **Related Story:** [STRY001005](../Stories/STRY001005.md)
+🔗 **Related Story:** [STRY001005](../Stories/STRY001005/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Contractors have contract end dates. Their Entities must auto-retire at 11:59 PM on that date, and pre-emptively close open attestations as "Incomplete."

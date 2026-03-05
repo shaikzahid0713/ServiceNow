@@ -1,6 +1,6 @@
 # F-021  Entity Metadata Enrichment from HR Profile
 
-🔗 **Related Story:** [STRY001021](../Stories/STRY001021.md)
+🔗 **Related Story:** [STRY001021](../Stories/STRY001021/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Sync custom fields (e.g., "Clearance Level") from the `sn_hr_core_profile` to the `sn_grc_profile` for reporting, keeping them in sync daily.

@@ -1,6 +1,6 @@
 # F-025  Self Service Entity Profiling
 
-🔗 **Related Story:** [STRY001025](../Stories/STRY001025.md)
+🔗 **Related Story:** [STRY001025](../Stories/STRY001025/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Allow employees to fill out a Catalog Item that dynamically updates their Entity's criticality based on their self-reported access to sensitive systems.

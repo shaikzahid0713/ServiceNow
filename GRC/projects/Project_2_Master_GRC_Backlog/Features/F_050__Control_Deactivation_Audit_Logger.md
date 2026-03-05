@@ -1,6 +1,6 @@
 # F-050  Control Deactivation Audit Logger
 
-🔗 **Related Story:** [STRY001050](../Stories/STRY001050.md)
+🔗 **Related Story:** [STRY001050](../Stories/STRY001050/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a user manually retires a Control without retiring the Entity, force them to input a PIN and log a high-priority security event.

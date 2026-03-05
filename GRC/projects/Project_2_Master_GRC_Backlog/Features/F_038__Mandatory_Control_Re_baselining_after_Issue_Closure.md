@@ -1,6 +1,6 @@
 # F-038  Mandatory Control Re baselining after Issue Closure
 
-🔗 **Related Story:** [STRY001038](../Stories/STRY001038.md)
+🔗 **Related Story:** [STRY001038](../Stories/STRY001038/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When an Issue against a Control is closed, force the Control into the "Attest" state immediately, bypassing the normal frequency schedule.

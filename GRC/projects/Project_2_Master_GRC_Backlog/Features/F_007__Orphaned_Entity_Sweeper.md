@@ -1,6 +1,6 @@
 # F-007  Orphaned Entity Sweeper
 
-🔗 **Related Story:** [STRY001007](../Stories/STRY001007.md)
+🔗 **Related Story:** [STRY001007](../Stories/STRY001007/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Detect Entities that have no related Controls, Risks, or Engagements for >365 days and auto-archive them to save database space.

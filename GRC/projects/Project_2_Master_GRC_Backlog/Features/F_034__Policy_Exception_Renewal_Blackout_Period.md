@@ -1,6 +1,6 @@
 # F-034  Policy Exception Renewal Blackout Period
 
-🔗 **Related Story:** [STRY001034](../Stories/STRY001034.md)
+🔗 **Related Story:** [STRY001034](../Stories/STRY001034/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee's Policy Exception expires, they cannot request a new exception for the exact same Control for 30 days.

@@ -1,6 +1,6 @@
 # F-041  Department Level Compliance Threshold Alerts
 
-🔗 **Related Story:** [STRY001041](../Stories/STRY001041.md)
+🔗 **Related Story:** [STRY001041](../Stories/STRY001041/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If a Department's overall compliance drops below 80%, auto-generate an incident for the Department Head.

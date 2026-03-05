@@ -1,6 +1,6 @@
 # F-047  Evidence Tampering Detector
 
-🔗 **Related Story:** [STRY001047](../Stories/STRY001047.md)
+🔗 **Related Story:** [STRY001047](../Stories/STRY001047/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Calculate an MD5 Hash of attachments uploaded as evidence. If the same hash was uploaded for a previous year's attestation, flag it as "Duplicate Evidence".

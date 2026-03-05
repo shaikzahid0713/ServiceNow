@@ -1,3 +1,7 @@
+# 3  Auto Log Risk Events  Flow Designer
+
+🔗 **Related Story:** [STRY100003](../Stories/STRY100003/index.md)
+
 # Task: 3: Auto-Log Risk Events (Flow Designer)
 
 

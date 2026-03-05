@@ -1,6 +1,6 @@
 # F-043  Automated Policy Translation Task Generator
 
-🔗 **Related Story:** [STRY001043](../Stories/STRY001043.md)
+🔗 **Related Story:** [STRY001043](../Stories/STRY001043/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** When a Global Policy is published, auto-generate translation tasks for French, German, and Spanish regional compliance teams.

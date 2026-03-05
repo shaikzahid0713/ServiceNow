@@ -1,6 +1,6 @@
 # F-012  Downstream Entity Dependency Mapper
 
-🔗 **Related Story:** [STRY001012](../Stories/STRY001012.md)
+🔗 **Related Story:** [STRY001012](../Stories/STRY001012/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee owns a Business Service, automatically create a dependency record linking the Employee Entity to the Service Entity.

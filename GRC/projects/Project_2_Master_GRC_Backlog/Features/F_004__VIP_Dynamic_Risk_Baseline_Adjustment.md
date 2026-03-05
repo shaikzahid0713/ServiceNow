@@ -1,6 +1,6 @@
 # F-004  VIP Dynamic Risk Baseline Adjustment
 
-🔗 **Related Story:** [STRY001004](../Stories/STRY001004.md)
+🔗 **Related Story:** [STRY001004](../Stories/STRY001004/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee's `sys_user` record becomes a VIP, their related Entity must automatically cascade a "Criticality = High" update, forcing a re-evaluation of all attached Risks.

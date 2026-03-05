@@ -1,6 +1,6 @@
 # F-015  Board Member Entity Segregation   ACL Shielding
 
-🔗 **Related Story:** [STRY001015](../Stories/STRY001015.md)
+🔗 **Related Story:** [STRY001015](../Stories/STRY001015/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Entities classified as "Board Members" can only be viewed by the `grc_executive` role. Hide them from standard `grc_user` roles.

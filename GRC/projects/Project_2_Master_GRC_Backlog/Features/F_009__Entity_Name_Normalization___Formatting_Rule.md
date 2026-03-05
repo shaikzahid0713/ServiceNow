@@ -1,6 +1,6 @@
 # F-009  Entity Name Normalization   Formatting Rule
 
-🔗 **Related Story:** [STRY001009](../Stories/STRY001009.md)
+🔗 **Related Story:** [STRY001009](../Stories/STRY001009/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Standardize Entity names to "LastName, FirstName - [Department]" to differentiate them from raw user records in reports.

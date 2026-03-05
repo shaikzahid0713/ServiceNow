@@ -1,6 +1,6 @@
 # F-042  Policy Acknowledgment Escalation to Manager
 
-🔗 **Related Story:** [STRY001042](../Stories/STRY001042.md)
+🔗 **Related Story:** [STRY001042](../Stories/STRY001042/index.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee does not acknowledge a new Policy within 14 days, auto-assign the acknowledgment task to their manager.
