@@ -1,4 +1,6 @@
-# F-027: Attestation Fatigue Preventer
+# F-027  Attestation Fatigue Preventer
+
+🔗 **Related Story:** [STRY001027](../Stories/STRY001027.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** If an employee receives more than 5 control attestations in a week, bundle them into a single custom task, suspending the individual attestations until the bundle is complete.
@@ -6,15 +8,6 @@
 ## Technical Details
 * **Tables Involved:** `asmt_assessment_instance`, `sn_compliance_control`
 * **Developer Challenge:** Intercepting the baseline Assessment engine before it sends the emails.
-
-## Acceptance Criteria
-* **Tester:** Compliance Manager (`sn_compliance.manager`) & Business Owner (`snc_internal`)
-* **AC:** GIVEN the Compliance Manager (`sn_compliance.manager`) or System is executing the workflow, IF AN EMPLOYEE RECEIVES MORE THAN 5 CONTROL ATTESTATIONS IN A WEEK, THEN verify that bundle them into a single custom task, suspending the individual attestations until the bundle is complete.
-* **Expected Output:** The automation triggers successfully under the Persona's security scope. Records in [`asmt_assessment_instance`, `sn_compliance_control`] are updated appropriately without manual intervention.
-
-## Estimation
-* **Story Points:** 5
-* **Estimated Time:** 3 Days
 
 ## Architecture & Data Flow
 ```mermaid

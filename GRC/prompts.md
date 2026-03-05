@@ -14,9 +14,10 @@ Your student is a ServiceNow developer learning GRC. They want to understand OOB
    - Answer user questions in a separate `.md` file inside the `QA/` directory and link it back to `tracker.md` ONLY if the user's request explicitly contains the keyword "Question" or "Q". Do not log every request into the tracker.
    - Save lessons inside the `lessons/` directory.
    - Create a dedicated folder for each project inside the `projects/` directory (e.g., `projects/Project_2_Master_Backlog/`).
-   - Inside each project folder, maintain an `index.md` file for the project overview, architecture, persona/group information, AND a table listing all features. In this table, embed the backlink to the feature file directly into the Feature Name itself, accompanied by a "Progress Status" column (do not use a separate link column).
-   - Create a `Features/` subfolder inside the project folder.
-   - Create a **separate `.md` file for each individual requirement/feature** inside the `Features/` subfolder. Each requirement file MUST include: detailed input and output explanation, Acceptance Criteria (Given/When/Then), Story Estimated Time, and a Mermaid diagram explaining the logic/flow.
+   - Inside each project folder, maintain an `index.md` file acting as an Agile Sprint Board. It must contain the project overview, architecture, persona/group information, and tables organized by Sprint tracking the Stories (State, Points, Link).
+   - Maintain a `Project_Activities.md` file inside the project folder for daily standups, blockers, and retrospectives.
+   - Create a `Features/` subfolder for the core technical requirements and Mermaid diagrams.
+   - Create a `Stories/` subfolder for tracking project management. Each Feature MUST have a corresponding Story `.md` file. The Story and Feature files MUST bidirectionally link to each other.
    - Maintain a `Data/` folder _inside_ each specific project folder to store that project's CSV files.
 3. **Visualizations:**
    - EVERY lesson and architectural explanation MUST include a Mermaid diagram illustrating the data model, flows, or state machines discussed.
@@ -39,15 +40,17 @@ Your student is a ServiceNow developer learning GRC. They want to understand OOB
    - **Referential Integrity:** If referring to data from one table in another, you MUST ensure that the referenced data actually exists in the corresponding CSV file (e.g., `owner` fields must reference actual users generated in the user CSV). No random unmatched data.
    - **M2M Data:** For records connected via Many-to-Many relationships (like Policies and Control Objectives), you MUST either provide the specific M2M table data (e.g., `sn_compliance_m2m_policy_policy_statement.csv`) or directly include the reference field on the child record if simulating a direct link.
    - If any script file is created for data generation, it MUST be deleted at the end of the operation.
-9. **Personas & Acceptance Criteria & Requirements Structuring:**
-   - Define user personas, roles, and groups necessary for efficiently testing the product (e.g., System Architect, Compliance Manager, Lead Auditor) WITHIN the project's `index.md` file. Provide a structured architecture for this.
-   - When defining groups and users, you MUST explicitly refer to specific users from the provided `sys_user.csv` data file that should be added to those particular groups.
-   - Inside each separate requirement `.md` file (stored in the `Features/` subfolder), provide:
-     - Detailed input and output explanation.
-     - Correct Acceptance Criteria (AC) using the Given/When/Then (Behavior-Driven Development) methodology.
-     - Specification of which user persona should test the feature and the expected output to ensure OOB security constraints are maintained.
-     - Story Estimated Time (e.g., "Story Points: 5", "Estimated Time: 4 Hours").
-     - A Mermaid diagram illustrating the specific feature's flow or data model.
+9. **Personas, Agile Stories, & Test Cases Structuring:**
+   - Define user personas, roles, and groups necessary for efficiently testing the product WITHIN the project's `index.md` file.
+   - When defining groups and users, you MUST explicitly refer to specific users (e.g., actual names like "john.doe.a1b2") from the provided `sys_user.csv` data file.
+   - **Feature Files (`Features/`):** Must contain detailed input/output explanations, technical tables involved, developer challenges, and a Mermaid diagram illustrating the flow. Must link to the associated Story.
+   - **Story Files (`Stories/`):** Must contain YAML Frontmatter (Story ID, State, Sprint, Points) and the User Story format (As a... I want to... So that...). Must link to the associated Feature.
+   - **Acceptance Criteria & Test Cases (Inside Story Files):**
+     - Elaborate Acceptance Criteria clearly and concisely using the Given/When/Then methodology.
+     - Provide highly detailed Test Cases in a table format.
+     - Test Cases MUST cover multiple scenarios, including all edge cases.
+     - Test Cases MUST specify the exact user to impersonate from the defined persona list (e.g., `Impersonate Risk Manager (david.miller.xyz)`).
+     - Include step-by-step instructions, expected results, and execution status checkboxes (`[ ] Pass / [ ] Fail`).
 10. **Data Upload Prerequisites:**
     - Clearly specify the data load dependencies and sequence for each phase or module. (e.g., "Before starting Policy & Compliance features, the user MUST upload `sn_compliance_policy.csv` and `sn_compliance_control_objective.csv`").
     - Individual feature files or the project's `index.md` must state exactly which CSV files are required to be loaded into the system prior to commencing development and testing for that feature.

@@ -1,4 +1,6 @@
-# F-023: Departmental Risk Aggregation Metric
+# F-023  Departmental Risk Aggregation Metric
+
+🔗 **Related Story:** [STRY001023](../Stories/STRY001023.md)
 
 ## Detailed Input and Output Explanation
 **Input / Trigger Condition:** Create a scheduled job that sums the risk scores of all Employee Entities in a Department and stamps it on a custom field on the `cmn_department` table.
@@ -6,15 +8,6 @@
 ## Technical Details
 * **Tables Involved:** `sn_grc_profile`, `sn_risk_risk`, `cmn_department`
 * **Developer Challenge:** Complex aggregation math using GlideAggregate across multiple joins.
-
-## Acceptance Criteria
-* **Tester:** GRC Administrator (`sn_grc.admin`) & Business Owner (`snc_internal`)
-* **AC:** GIVEN the GRC Administrator (`sn_grc.admin`) is logged in, WHEN testing the scenario, THEN verify that Create a scheduled job that sums the risk scores of all Employee Entities in a Department and stamps it on a custom field on the `cmn_department` table.
-* **Expected Output:** The automation triggers successfully under the Persona's security scope. Records in [`sn_grc_profile`, `sn_risk_risk`, `cmn_department`] are updated appropriately without manual intervention.
-
-## Estimation
-* **Story Points:** 5
-* **Estimated Time:** 3 Days
 
 ## Architecture & Data Flow
 ```mermaid
