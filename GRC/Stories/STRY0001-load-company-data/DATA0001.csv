@@ -1,0 +1,4 @@
+number,name,u_short_name,u_company_type,u_industry,parent,city,country,u_founded_year,u_employee_count,u_website,u_in_org_grc
+COMP0001,Nebula Tech Holdings,Nebula Holdings,parent,technology,,Austin,United States,2005,520,https://holdings.nebula.example,true
+COMP0002,Nebula SaaS Solutions,Nebula SaaS,subsidiary,saas,COMP0001,San Francisco,United States,2011,260,https://saas.nebula.example,true
+COMP0003,Nebula Consulting Services,Nebula Consulting,subsidiary,consulting,COMP0001,London,United Kingdom,2014,220,https://consulting.nebula.example,true

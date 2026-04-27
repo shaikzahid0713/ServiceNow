@@ -1,0 +1,51 @@
+number,u_title,u_department,u_job_level,u_job_family,u_employment_type,u_is_manager,u_status,active
+POS0001,Chief Executive Officer,DEPT0001,E2,executive,full_time,true,filled,true
+POS0002,Chief Financial Officer,DEPT0001,E2,executive,full_time,true,filled,true
+POS0003,Chief People Officer,DEPT0001,E1,executive,full_time,true,filled,true
+POS0004,General Counsel,DEPT0004,E1,legal,full_time,true,filled,true
+POS0005,Chief Risk Officer,DEPT0010,E1,executive,full_time,true,filled,true
+POS0006,Chief Audit Executive,DEPT0009,E1,executive,full_time,true,filled,true
+POS0007,VP Human Resources,DEPT0002,M3,hr,full_time,true,filled,true
+POS0008,HR Business Partner,DEPT0002,IC4,hr,full_time,false,filled,true
+POS0009,Senior HR Analyst,DEPT0002,IC3,hr,full_time,false,filled,true
+POS0010,Finance Controller,DEPT0003,M2,finance,full_time,true,filled,true
+POS0011,Senior Financial Analyst,DEPT0003,IC4,finance,full_time,false,filled,true
+POS0012,IT Director,DEPT0005,M2,operations,full_time,true,filled,true
+POS0013,VP Product Engineering,DEPT0011,M3,engineering,full_time,true,filled,true
+POS0014,Director Product Engineering,DEPT0011,M2,engineering,full_time,true,filled,true
+POS0015,Engineering Manager,DEPT0011,M1,engineering,full_time,true,filled,true
+POS0016,Principal Software Engineer,DEPT0011,IC5,engineering,full_time,false,filled,true
+POS0017,Senior Software Engineer,DEPT0011,IC4,engineering,full_time,false,filled,true
+POS0018,Software Engineer II,DEPT0011,IC3,engineering,full_time,false,filled,true
+POS0019,Software Engineer I,DEPT0011,IC2,engineering,full_time,false,filled,true
+POS0020,Platform Engineering Manager,DEPT0012,M1,engineering,full_time,true,filled,true
+POS0021,Senior Platform Engineer,DEPT0012,IC4,engineering,full_time,false,filled,true
+POS0022,Site Reliability Engineer,DEPT0013,IC3,engineering,full_time,false,filled,true
+POS0023,DevOps Lead,DEPT0013,M1,engineering,full_time,true,filled,true
+POS0024,Customer Success Manager,DEPT0014,IC3,sales,full_time,false,filled,true
+POS0025,VP Customer Success,DEPT0014,M2,sales,full_time,true,filled,true
+POS0026,Senior Sales Executive,DEPT0015,IC4,sales,full_time,false,filled,true
+POS0027,Sales Director,DEPT0015,M2,sales,full_time,true,filled,true
+POS0028,Product Marketing Manager,DEPT0016,IC3,marketing,full_time,false,filled,true
+POS0029,Support Engineer,DEPT0017,IC2,support,full_time,false,filled,true
+POS0030,Support Manager,DEPT0017,M1,support,full_time,true,filled,true
+POS0031,Security Engineer,DEPT0018,IC3,engineering,full_time,false,filled,true
+POS0032,CISO,DEPT0018,M3,executive,full_time,true,filled,true
+POS0033,Data Scientist,DEPT0019,IC3,product,full_time,false,filled,true
+POS0034,QA Engineer,DEPT0020,IC3,engineering,full_time,false,filled,true
+POS0035,VP Consulting Delivery,DEPT0021,M3,consulting,full_time,true,filled,true
+POS0036,Delivery Director,DEPT0021,M2,consulting,full_time,true,filled,true
+POS0037,Senior Consultant,DEPT0021,IC4,consulting,full_time,false,filled,true
+POS0038,Consultant,DEPT0021,IC3,consulting,full_time,false,filled,true
+POS0039,Associate Consultant,DEPT0021,IC2,consulting,full_time,false,filled,true
+POS0040,Practice Lead,DEPT0022,M2,consulting,full_time,true,filled,true
+POS0041,Account Executive Consulting,DEPT0023,IC4,sales,full_time,false,filled,true
+POS0042,Solution Architect,DEPT0024,IC4,consulting,full_time,false,filled,true
+POS0043,Resource Manager,DEPT0025,IC3,operations,full_time,false,filled,true
+POS0044,Training Lead,DEPT0026,M1,hr,full_time,true,filled,true
+POS0045,Quality Reviewer,DEPT0027,IC4,consulting,full_time,false,filled,true
+POS0046,Client Success Manager,DEPT0028,IC3,consulting,full_time,false,filled,true
+POS0047,Consulting Operations Manager,DEPT0029,M1,operations,full_time,true,filled,true
+POS0048,Partnership Manager,DEPT0030,M1,sales,full_time,true,filled,true
+POS0049,Contractor Developer,DEPT0011,IC3,engineering,contractor,false,filled,true
+POS0050,Summer Intern Engineering,DEPT0011,IC1,engineering,intern,false,open,true

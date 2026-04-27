@@ -1,0 +1,101 @@
+u_employee_number,first_name,last_name,user_name,email,title,phone,company_number,department_number,position_number,manager_employee_number,u_hire_date,u_employment_status,u_in_org_grc,active
+EMP0001,Aarav,Kapoor,aarav.kapoor,aarav.kapoor@nebula.example,Chief Executive Officer,+1-512-555-0101,COMP0001,DEPT0001,POS0001,,2005-06-01,active,true,true
+EMP0002,Priya,Menon,priya.menon,priya.menon@nebula.example,Chief Financial Officer,+1-512-555-0102,COMP0001,DEPT0001,POS0002,EMP0001,2007-03-15,active,true,true
+EMP0003,Ethan,Walker,ethan.walker,ethan.walker@nebula.example,Chief People Officer,+1-512-555-0103,COMP0001,DEPT0001,POS0003,EMP0001,2008-09-10,active,true,true
+EMP0004,Sofia,Martinez,sofia.martinez,sofia.martinez@nebula.example,General Counsel,+1-512-555-0104,COMP0001,DEPT0004,POS0004,EMP0001,2009-01-20,active,true,true
+EMP0005,Rohan,Iyer,rohan.iyer,rohan.iyer@nebula.example,Chief Risk Officer,+1-512-555-0105,COMP0001,DEPT0010,POS0005,EMP0001,2010-11-05,active,true,true
+EMP0006,Jasmine,Okafor,jasmine.okafor,jasmine.okafor@nebula.example,Chief Audit Executive,+1-512-555-0106,COMP0001,DEPT0009,POS0006,EMP0001,2011-04-12,active,true,true
+EMP0007,Liam,Foster,liam.foster,liam.foster@nebula.example,VP Human Resources,+1-512-555-0107,COMP0001,DEPT0002,POS0007,EMP0003,2012-02-18,active,true,true
+EMP0008,Nisha,Rao,nisha.rao,nisha.rao@nebula.example,HR Business Partner,+1-512-555-0108,COMP0001,DEPT0002,POS0008,EMP0007,2015-06-22,active,true,true
+EMP0009,Carlos,Rivera,carlos.rivera,carlos.rivera@nebula.example,HR Business Partner,+1-512-555-0109,COMP0001,DEPT0002,POS0008,EMP0007,2016-08-30,active,true,true
+EMP0010,Mei,Chen,mei.chen,mei.chen@nebula.example,Senior HR Analyst,+1-512-555-0110,COMP0001,DEPT0002,POS0009,EMP0007,2018-01-15,active,true,true
+EMP0011,David,Park,david.park,david.park@nebula.example,Finance Controller,+1-512-555-0111,COMP0001,DEPT0003,POS0010,EMP0002,2013-07-01,active,true,true
+EMP0012,Emma,Johansson,emma.johansson,emma.johansson@nebula.example,Senior Financial Analyst,+1-512-555-0112,COMP0001,DEPT0003,POS0011,EMP0011,2017-09-18,active,true,true
+EMP0013,Arjun,Sharma,arjun.sharma,arjun.sharma@nebula.example,Senior Financial Analyst,+1-512-555-0113,COMP0001,DEPT0003,POS0011,EMP0011,2019-03-04,active,true,true
+EMP0014,Rachel,Kim,rachel.kim,rachel.kim@nebula.example,IT Director,+1-512-555-0114,COMP0001,DEPT0005,POS0012,EMP0002,2014-10-10,active,true,true
+EMP0015,Marcus,Hughes,marcus.hughes,marcus.hughes@nebula.example,Senior Financial Analyst,+1-512-555-0115,COMP0001,DEPT0003,POS0011,EMP0011,2020-05-11,active,true,true
+EMP0016,Jin,Park,jin.park,jin.park@nebula.example,VP Product Engineering,+1-415-555-0201,COMP0002,DEPT0011,POS0013,EMP0001,2011-11-01,active,true,true
+EMP0017,Olivia,Bennett,olivia.bennett,olivia.bennett@nebula.example,Director Product Engineering,+1-415-555-0202,COMP0002,DEPT0011,POS0014,EMP0016,2013-04-15,active,true,true
+EMP0018,Vikram,Nair,vikram.nair,vikram.nair@nebula.example,Engineering Manager,+1-415-555-0203,COMP0002,DEPT0011,POS0015,EMP0017,2014-09-22,active,true,true
+EMP0019,Lena,Kowalski,lena.kowalski,lena.kowalski@nebula.example,Engineering Manager,+1-415-555-0204,COMP0002,DEPT0011,POS0015,EMP0017,2015-12-05,active,true,true
+EMP0020,Noah,Anderson,noah.anderson,noah.anderson@nebula.example,Principal Software Engineer,+1-415-555-0205,COMP0002,DEPT0011,POS0016,EMP0018,2014-07-19,active,true,true
+EMP0021,Zara,Ahmed,zara.ahmed,zara.ahmed@nebula.example,Senior Software Engineer,+1-415-555-0206,COMP0002,DEPT0011,POS0017,EMP0018,2016-02-10,active,true,true
+EMP0022,Felix,Mueller,felix.mueller,felix.mueller@nebula.example,Senior Software Engineer,+1-415-555-0207,COMP0002,DEPT0011,POS0017,EMP0018,2017-06-25,active,true,true
+EMP0023,Ananya,Patel,ananya.patel,ananya.patel@nebula.example,Senior Software Engineer,+1-415-555-0208,COMP0002,DEPT0011,POS0017,EMP0019,2018-10-08,active,true,true
+EMP0024,Tom,Baker,tom.baker,tom.baker@nebula.example,Software Engineer II,+1-415-555-0209,COMP0002,DEPT0011,POS0018,EMP0019,2020-01-14,active,true,true
+EMP0025,Yuki,Tanaka,yuki.tanaka,yuki.tanaka@nebula.example,Software Engineer II,+1-415-555-0210,COMP0002,DEPT0011,POS0018,EMP0019,2020-08-30,active,true,true
+EMP0026,Kai,Schmidt,kai.schmidt,kai.schmidt@nebula.example,Software Engineer I,+1-415-555-0211,COMP0002,DEPT0011,POS0019,EMP0018,2022-06-06,active,true,true
+EMP0027,Isha,Desai,isha.desai,isha.desai@nebula.example,Software Engineer I,+1-415-555-0212,COMP0002,DEPT0011,POS0019,EMP0019,2022-09-12,active,true,true
+EMP0028,Ben,Carter,ben.carter,ben.carter@nebula.example,Platform Engineering Manager,+1-415-555-0213,COMP0002,DEPT0012,POS0020,EMP0016,2015-05-18,active,true,true
+EMP0029,Hanh,Nguyen,hanh.nguyen,hanh.nguyen@nebula.example,Senior Platform Engineer,+1-415-555-0214,COMP0002,DEPT0012,POS0021,EMP0028,2017-11-03,active,true,true
+EMP0030,Omar,El-Sayed,omar.el-sayed,omar.el-sayed@nebula.example,Senior Platform Engineer,+1-415-555-0215,COMP0002,DEPT0012,POS0021,EMP0028,2018-07-22,active,true,true
+EMP0031,Maya,Blackwood,maya.blackwood,maya.blackwood@nebula.example,Site Reliability Engineer,+1-415-555-0216,COMP0002,DEPT0013,POS0022,EMP0032,2019-04-11,active,true,true
+EMP0032,Ravi,Subramanian,ravi.subramanian,ravi.subramanian@nebula.example,DevOps Lead,+1-415-555-0217,COMP0002,DEPT0013,POS0023,EMP0016,2016-03-09,active,true,true
+EMP0033,Clara,Dubois,clara.dubois,clara.dubois@nebula.example,Customer Success Manager,+1-415-555-0218,COMP0002,DEPT0014,POS0024,EMP0034,2019-09-17,active,true,true
+EMP0034,Jacob,Stone,jacob.stone,jacob.stone@nebula.example,VP Customer Success,+1-415-555-0219,COMP0002,DEPT0014,POS0025,EMP0001,2014-02-20,active,true,true
+EMP0035,Ingrid,Larsen,ingrid.larsen,ingrid.larsen@nebula.example,Customer Success Manager,+1-415-555-0220,COMP0002,DEPT0014,POS0024,EMP0034,2020-06-05,active,true,true
+EMP0036,Sam,Whitfield,sam.whitfield,sam.whitfield@nebula.example,Senior Sales Executive,+1-415-555-0221,COMP0002,DEPT0015,POS0026,EMP0037,2018-01-08,active,true,true
+EMP0037,Theo,Anders,theo.anders,theo.anders@nebula.example,Sales Director,+1-415-555-0222,COMP0002,DEPT0015,POS0027,EMP0001,2013-09-12,active,true,true
+EMP0038,Lily,Zhang,lily.zhang,lily.zhang@nebula.example,Senior Sales Executive,+1-415-555-0223,COMP0002,DEPT0015,POS0026,EMP0037,2019-12-02,active,true,true
+EMP0039,Mateo,Alvarez,mateo.alvarez,mateo.alvarez@nebula.example,Product Marketing Manager,+1-415-555-0224,COMP0002,DEPT0016,POS0028,EMP0001,2017-04-22,active,true,true
+EMP0040,Alice,Thompson,alice.thompson,alice.thompson@nebula.example,Support Engineer,+1-415-555-0225,COMP0002,DEPT0017,POS0029,EMP0041,2021-02-14,active,true,true
+EMP0041,George,Harper,george.harper,george.harper@nebula.example,Support Manager,+1-415-555-0226,COMP0002,DEPT0017,POS0030,EMP0034,2016-08-11,active,true,true
+EMP0042,Julia,Rossi,julia.rossi,julia.rossi@nebula.example,Support Engineer,+1-415-555-0227,COMP0002,DEPT0017,POS0029,EMP0041,2020-11-24,active,true,true
+EMP0043,Hiroshi,Yamada,hiroshi.yamada,hiroshi.yamada@nebula.example,Security Engineer,+1-415-555-0228,COMP0002,DEPT0018,POS0031,EMP0044,2018-05-30,active,true,true
+EMP0044,Nora,McLeod,nora.mcleod,nora.mcleod@nebula.example,CISO,+1-415-555-0229,COMP0002,DEPT0018,POS0032,EMP0001,2013-06-14,active,true,true
+EMP0045,Elena,Vasquez,elena.vasquez,elena.vasquez@nebula.example,Data Scientist,+1-415-555-0230,COMP0002,DEPT0019,POS0033,EMP0016,2019-07-07,active,true,true
+EMP0046,Peter,Hall,peter.hall,peter.hall@nebula.example,QA Engineer,+1-415-555-0231,COMP0002,DEPT0020,POS0034,EMP0017,2020-03-18,active,true,true
+EMP0047,Kofi,Mensah,kofi.mensah,kofi.mensah@nebula.example,VP Consulting Delivery,+44-20-555-0301,COMP0003,DEPT0021,POS0035,EMP0001,2014-11-01,active,true,true
+EMP0048,Sasha,Petrov,sasha.petrov,sasha.petrov@nebula.example,Delivery Director,+44-20-555-0302,COMP0003,DEPT0021,POS0036,EMP0047,2015-08-25,active,true,true
+EMP0049,Chiara,Romano,chiara.romano,chiara.romano@nebula.example,Delivery Director,+44-20-555-0303,COMP0003,DEPT0021,POS0036,EMP0047,2016-12-13,active,true,true
+EMP0050,Daniel,Fischer,daniel.fischer,daniel.fischer@nebula.example,Senior Consultant,+44-20-555-0304,COMP0003,DEPT0021,POS0037,EMP0048,2017-03-28,active,true,true
+EMP0051,Aisha,Khan,aisha.khan,aisha.khan@nebula.example,Senior Consultant,+44-20-555-0305,COMP0003,DEPT0021,POS0037,EMP0048,2017-10-19,active,true,true
+EMP0052,Finley,Reid,finley.reid,finley.reid@nebula.example,Senior Consultant,+44-20-555-0306,COMP0003,DEPT0021,POS0037,EMP0049,2018-04-09,active,true,true
+EMP0053,Grace,Holloway,grace.holloway,grace.holloway@nebula.example,Consultant,+44-20-555-0307,COMP0003,DEPT0021,POS0038,EMP0049,2019-06-21,active,true,true
+EMP0054,Mohammed,Hussain,mohammed.hussain,mohammed.hussain@nebula.example,Consultant,+44-20-555-0308,COMP0003,DEPT0021,POS0038,EMP0048,2019-11-04,active,true,true
+EMP0055,Sara,Bergstrom,sara.bergstrom,sara.bergstrom@nebula.example,Consultant,+44-20-555-0309,COMP0003,DEPT0021,POS0038,EMP0049,2020-02-16,active,true,true
+EMP0056,Arnav,Mehra,arnav.mehra,arnav.mehra@nebula.example,Consultant,+44-20-555-0310,COMP0003,DEPT0021,POS0038,EMP0048,2020-07-27,active,true,true
+EMP0057,Lina,Petit,lina.petit,lina.petit@nebula.example,Associate Consultant,+44-20-555-0311,COMP0003,DEPT0021,POS0039,EMP0049,2022-01-10,active,true,true
+EMP0058,Ravi,Verma,ravi.verma,ravi.verma@nebula.example,Associate Consultant,+44-20-555-0312,COMP0003,DEPT0021,POS0039,EMP0048,2022-04-18,active,true,true
+EMP0059,Amelia,Clarke,amelia.clarke,amelia.clarke@nebula.example,Practice Lead,+44-20-555-0313,COMP0003,DEPT0022,POS0040,EMP0047,2016-09-09,active,true,true
+EMP0060,Oscar,Meyer,oscar.meyer,oscar.meyer@nebula.example,Account Executive Consulting,+44-20-555-0314,COMP0003,DEPT0023,POS0041,EMP0001,2018-11-21,active,true,true
+EMP0061,Zoe,Bennett,zoe.bennett,zoe.bennett@nebula.example,Solution Architect,+44-20-555-0315,COMP0003,DEPT0024,POS0042,EMP0047,2017-05-05,active,true,true
+EMP0062,Henri,Lefevre,henri.lefevre,henri.lefevre@nebula.example,Solution Architect,+44-20-555-0316,COMP0003,DEPT0024,POS0042,EMP0047,2018-02-28,active,true,true
+EMP0063,Priscilla,Abara,priscilla.abara,priscilla.abara@nebula.example,Resource Manager,+44-20-555-0317,COMP0003,DEPT0025,POS0043,EMP0003,2019-08-06,active,true,true
+EMP0064,Toby,Walsh,toby.walsh,toby.walsh@nebula.example,Training Lead,+44-20-555-0318,COMP0003,DEPT0026,POS0044,EMP0003,2017-12-17,active,true,true
+EMP0065,Ines,Almeida,ines.almeida,ines.almeida@nebula.example,Quality Reviewer,+44-20-555-0319,COMP0003,DEPT0027,POS0045,EMP0048,2018-06-24,active,true,true
+EMP0066,Matthew,Foster,matthew.foster,matthew.foster@nebula.example,Client Success Manager,+44-20-555-0320,COMP0003,DEPT0028,POS0046,EMP0047,2019-03-13,active,true,true
+EMP0067,Amara,Okoye,amara.okoye,amara.okoye@nebula.example,Consulting Operations Manager,+44-20-555-0321,COMP0003,DEPT0029,POS0047,EMP0047,2017-08-29,active,true,true
+EMP0068,Lars,Hansen,lars.hansen,lars.hansen@nebula.example,Partnership Manager,+44-20-555-0322,COMP0003,DEPT0030,POS0048,EMP0001,2019-10-01,active,true,true
+EMP0069,Victor,Castro,victor.castro,victor.castro@nebula.example,Contractor Developer,+1-415-555-0232,COMP0002,DEPT0011,POS0049,EMP0018,2023-03-15,active,true,true
+EMP0070,Rhea,Kulkarni,rhea.kulkarni,rhea.kulkarni@nebula.example,Summer Intern Engineering,+1-415-555-0233,COMP0002,DEPT0011,POS0050,EMP0019,2024-06-03,active,true,true
+EMP0071,James,Turner,james.turner,james.turner@nebula.example,Consultant,+44-20-555-0323,COMP0003,DEPT0021,POS0038,EMP0049,2020-10-14,active,true,true
+EMP0072,Sophia,Kingston,sophia.kingston,sophia.kingston@nebula.example,Senior HR Analyst,+1-512-555-0116,COMP0001,DEPT0002,POS0009,EMP0007,2021-04-20,active,true,true
+EMP0073,Aditya,Joshi,aditya.joshi,aditya.joshi@nebula.example,Senior Financial Analyst,+1-512-555-0117,COMP0001,DEPT0003,POS0011,EMP0011,2021-07-01,active,true,true
+EMP0074,Leo,Braun,leo.braun,leo.braun@nebula.example,Principal Software Engineer,+1-415-555-0234,COMP0002,DEPT0011,POS0016,EMP0018,2015-02-01,active,true,true
+EMP0075,Hannah,Morgan,hannah.morgan,hannah.morgan@nebula.example,Senior Platform Engineer,+1-415-555-0235,COMP0002,DEPT0012,POS0021,EMP0028,2019-02-15,active,true,true
+EMP0076,Andre,Silva,andre.silva,andre.silva@nebula.example,Site Reliability Engineer,+1-415-555-0236,COMP0002,DEPT0013,POS0022,EMP0032,2020-05-06,active,true,true
+EMP0077,Helena,Novak,helena.novak,helena.novak@nebula.example,Customer Success Manager,+1-415-555-0237,COMP0002,DEPT0014,POS0024,EMP0034,2021-01-28,active,true,true
+EMP0078,Jack,Ellis,jack.ellis,jack.ellis@nebula.example,Senior Sales Executive,+1-415-555-0238,COMP0002,DEPT0015,POS0026,EMP0037,2020-09-14,active,true,true
+EMP0079,Mira,Shah,mira.shah,mira.shah@nebula.example,Security Engineer,+1-415-555-0239,COMP0002,DEPT0018,POS0031,EMP0044,2019-06-30,active,true,true
+EMP0080,Tomoko,Ishii,tomoko.ishii,tomoko.ishii@nebula.example,Data Scientist,+1-415-555-0240,COMP0002,DEPT0019,POS0033,EMP0016,2020-12-07,active,true,true
+EMP0081,Erik,Olsen,erik.olsen,erik.olsen@nebula.example,QA Engineer,+1-415-555-0241,COMP0002,DEPT0020,POS0034,EMP0017,2021-03-22,active,true,true
+EMP0082,Rose,Chandler,rose.chandler,rose.chandler@nebula.example,Senior Consultant,+44-20-555-0324,COMP0003,DEPT0021,POS0037,EMP0048,2019-05-19,active,true,true
+EMP0083,Tariq,Shaikh,tariq.shaikh,tariq.shaikh@nebula.example,Consultant,+44-20-555-0325,COMP0003,DEPT0021,POS0038,EMP0049,2021-08-02,active,true,true
+EMP0084,Ingrid,Eriksson,ingrid.eriksson,ingrid.eriksson@nebula.example,Associate Consultant,+44-20-555-0326,COMP0003,DEPT0021,POS0039,EMP0048,2022-11-07,active,true,true
+EMP0085,Bruno,Moretti,bruno.moretti,bruno.moretti@nebula.example,Solution Architect,+44-20-555-0327,COMP0003,DEPT0024,POS0042,EMP0047,2019-01-24,active,true,true
+EMP0086,Ada,Nkem,ada.nkem,ada.nkem@nebula.example,Client Success Manager,+44-20-555-0328,COMP0003,DEPT0028,POS0046,EMP0047,2020-04-11,active,true,true
+EMP0087,Charlotte,Wu,charlotte.wu,charlotte.wu@nebula.example,Software Engineer II,+1-415-555-0242,COMP0002,DEPT0011,POS0018,EMP0019,2021-10-25,active,true,true
+EMP0088,Oliver,Pryce,oliver.pryce,oliver.pryce@nebula.example,Software Engineer I,+1-415-555-0243,COMP0002,DEPT0011,POS0019,EMP0018,2023-05-15,active,true,true
+EMP0089,Riya,Agarwal,riya.agarwal,riya.agarwal@nebula.example,Software Engineer II,+1-415-555-0244,COMP0002,DEPT0011,POS0018,EMP0019,2022-03-09,active,true,true
+EMP0090,Neo,Molefe,neo.molefe,neo.molefe@nebula.example,Support Engineer,+1-415-555-0245,COMP0002,DEPT0017,POS0029,EMP0041,2022-07-19,active,true,true
+EMP0091,Pedro,Lopez,pedro.lopez,pedro.lopez@nebula.example,Support Engineer,+1-415-555-0246,COMP0002,DEPT0017,POS0029,EMP0041,2023-01-30,active,true,true
+EMP0092,Simone,Laurent,simone.laurent,simone.laurent@nebula.example,Customer Success Manager,+1-415-555-0247,COMP0002,DEPT0014,POS0024,EMP0034,2022-05-16,active,true,true
+EMP0093,Maria,Esposito,maria.esposito,maria.esposito@nebula.example,Senior Financial Analyst,+1-512-555-0118,COMP0001,DEPT0003,POS0011,EMP0011,2022-08-22,active,true,true
+EMP0094,Wei,Liu,wei.liu,wei.liu@nebula.example,Senior Software Engineer,+1-415-555-0248,COMP0002,DEPT0011,POS0017,EMP0019,2018-12-03,active,true,true
+EMP0095,Gabriel,Costa,gabriel.costa,gabriel.costa@nebula.example,Consultant,+44-20-555-0329,COMP0003,DEPT0021,POS0038,EMP0048,2021-04-12,active,true,true
+EMP0096,Nadia,Ahmadi,nadia.ahmadi,nadia.ahmadi@nebula.example,Senior Consultant,+44-20-555-0330,COMP0003,DEPT0021,POS0037,EMP0049,2018-09-17,active,true,true
+EMP0097,Aiko,Watanabe,aiko.watanabe,aiko.watanabe@nebula.example,Senior Platform Engineer,+1-415-555-0249,COMP0002,DEPT0012,POS0021,EMP0028,2019-11-26,active,true,true
+EMP0098,Stefan,Berg,stefan.berg,stefan.berg@nebula.example,Security Engineer,+1-415-555-0250,COMP0002,DEPT0018,POS0031,EMP0044,2020-06-11,active,true,true
+EMP0099,Lucia,Fernandez,lucia.fernandez,lucia.fernandez@nebula.example,Account Executive Consulting,+44-20-555-0331,COMP0003,DEPT0023,POS0041,EMP0001,2019-07-23,active,true,true
+EMP0100,Nikhil,Bhat,nikhil.bhat,nikhil.bhat@nebula.example,Principal Software Engineer,+1-415-555-0251,COMP0002,DEPT0011,POS0016,EMP0018,2016-05-12,active,true,true

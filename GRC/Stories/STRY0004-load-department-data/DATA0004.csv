@@ -1,0 +1,31 @@
+number,name,u_company,u_department_type,u_cost_center_code,u_headcount,description,u_in_org_grc,active
+DEPT0001,Executive Office,COMP0001,corporate,HQ-EXEC,8,C-suite leadership and board liaison,true,true
+DEPT0002,Human Resources,COMP0001,support_function,HQ-HR,24,Group-wide HR operations and policy,true,true
+DEPT0003,Finance,COMP0001,support_function,HQ-FIN,30,Group finance accounting and controllership,true,true
+DEPT0004,Legal,COMP0001,support_function,HQ-LEG,14,Corporate legal counsel and contracts,true,true
+DEPT0005,Information Technology,COMP0001,support_function,HQ-IT,38,Shared IT services and endpoint support,true,true
+DEPT0006,Corporate Marketing,COMP0001,support_function,HQ-MKT,18,Brand and group marketing,true,true
+DEPT0007,Communications,COMP0001,support_function,HQ-COM,10,Internal and external communications,true,true
+DEPT0008,Strategy,COMP0001,corporate,HQ-STR,12,Corporate strategy and M&A,true,true
+DEPT0009,Internal Audit,COMP0001,corporate,HQ-IA,16,Independent internal audit (3rd line of defense),true,true
+DEPT0010,Risk and Compliance,COMP0001,corporate,HQ-RC,22,Enterprise risk and compliance (2nd line of defense),true,true
+DEPT0011,Product Engineering,COMP0002,business_function,SAAS-PRD,58,Core SaaS product engineering,true,true
+DEPT0012,Platform Engineering,COMP0002,business_function,SAAS-PLT,34,Cloud platform and infrastructure,true,true
+DEPT0013,DevOps and SRE,COMP0002,business_function,SAAS-OPS,18,Site reliability and deployment,true,true
+DEPT0014,Customer Success,COMP0002,business_function,SAAS-CS,22,Customer onboarding and retention,true,true
+DEPT0015,Sales,COMP0002,business_function,SAAS-SAL,26,SaaS new-business sales,true,true
+DEPT0016,Product Marketing,COMP0002,support_function,SAAS-MKT,12,Product marketing and demand generation,true,true
+DEPT0017,Customer Support,COMP0002,business_function,SAAS-SUP,28,Tier 1 and 2 customer support,true,true
+DEPT0018,Security,COMP0002,support_function,SAAS-SEC,14,Product and cloud security,true,true
+DEPT0019,Data Science,COMP0002,business_function,SAAS-DS,16,Analytics and ML product work,true,true
+DEPT0020,Quality Assurance,COMP0002,support_function,SAAS-QA,12,Product QA and test automation,true,true
+DEPT0021,Delivery,COMP0003,business_function,CON-DEL,78,Consulting delivery practice,true,true
+DEPT0022,Practice Management,COMP0003,business_function,CON-PM,14,Practice leadership and methodology,true,true
+DEPT0023,Consulting Sales,COMP0003,business_function,CON-SAL,18,Consulting sales and relationship management,true,true
+DEPT0024,Pre-Sales,COMP0003,support_function,CON-PRE,12,Solution architecture and proposals,true,true
+DEPT0025,Staffing,COMP0003,support_function,CON-STF,10,Resource management and allocation,true,true
+DEPT0026,Training Academy,COMP0003,support_function,CON-TRN,14,Consultant training and certification,true,true
+DEPT0027,Quality,COMP0003,support_function,CON-QLT,10,Engagement quality review,true,true
+DEPT0028,Client Success,COMP0003,business_function,CON-CSM,16,Client relationship management,true,true
+DEPT0029,Operations,COMP0003,support_function,CON-OPS,14,Consulting operations and PMO,true,true
+DEPT0030,Partnerships,COMP0003,business_function,CON-PAR,10,Strategic technology partnerships,true,true

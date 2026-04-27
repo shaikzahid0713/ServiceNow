@@ -1,0 +1,9 @@
+name,description,type,issuing_authority,document_source,effective_date
+SOC 2 Trust Services Criteria,Trust services criteria for security availability confidentiality processing integrity and privacy,regulation,AICPA,https://www.aicpa.org/soc2,2017-04-15
+ISO/IEC 27001:2022,Information security management system requirements,standard,ISO,https://www.iso.org/standard/27001,2022-10-25
+GDPR,General Data Protection Regulation for EU personal data,regulation,European Union,https://eur-lex.europa.eu/eli/reg/2016/679,2018-05-25
+FMLA,Family and Medical Leave Act (US),regulation,US Department of Labor,https://www.dol.gov/agencies/whd/fmla,1993-02-05
+FLSA,Fair Labor Standards Act (US),regulation,US Department of Labor,https://www.dol.gov/agencies/whd/flsa,1938-06-25
+EEOC Title VII,Equal Employment Opportunity Commission Title VII on workplace discrimination,regulation,EEOC,https://www.eeoc.gov/laws/statutes/titlevii,1964-07-02
+OSHA General Duty Clause,Occupational Safety and Health Administration general duty clause,regulation,OSHA,https://www.osha.gov/laws-regs,1970-12-29
+Nebula Code of Conduct,Internal code of conduct governing ethical behavior and compliance for all Nebula group employees,internal_policy,Nebula Tech Holdings,Internal HR,2015-01-01

@@ -1,0 +1,52 @@
+name,reference,summary,authority_document
+CC1.1,CC1.1,Commitment to integrity and ethical values,SOC 2 Trust Services Criteria
+CC1.2,CC1.2,Board independence and oversight,SOC 2 Trust Services Criteria
+CC1.3,CC1.3,Organizational structure and reporting lines,SOC 2 Trust Services Criteria
+CC1.4,CC1.4,Commitment to attract develop and retain competent people,SOC 2 Trust Services Criteria
+CC1.5,CC1.5,Individuals held accountable for internal control responsibilities,SOC 2 Trust Services Criteria
+CC2.1,CC2.1,Communication of information to support internal control,SOC 2 Trust Services Criteria
+CC5.2,CC5.2,Policies and procedures support achievement of objectives,SOC 2 Trust Services Criteria
+CC5.3,CC5.3,Policies for personnel security including background checks,SOC 2 Trust Services Criteria
+CC6.1,CC6.1,Logical access controls manage access to systems,SOC 2 Trust Services Criteria
+CC6.2,CC6.2,User access provisioning and deprovisioning,SOC 2 Trust Services Criteria
+CC6.3,CC6.3,Authorization of access based on role,SOC 2 Trust Services Criteria
+CC7.4,CC7.4,Security incident response,SOC 2 Trust Services Criteria
+A.5.1,A.5.1,Information security policies,ISO/IEC 27001:2022
+A.6.1,A.6.1,Screening of candidates,ISO/IEC 27001:2022
+A.6.2,A.6.2,Terms and conditions of employment,ISO/IEC 27001:2022
+A.6.3,A.6.3,Information security awareness education and training,ISO/IEC 27001:2022
+A.6.4,A.6.4,Disciplinary process for policy violations,ISO/IEC 27001:2022
+A.6.5,A.6.5,Responsibilities after termination or change of employment,ISO/IEC 27001:2022
+A.7.7,A.7.7,Clear desk and clear screen,ISO/IEC 27001:2022
+A.8.10,A.8.10,Information deletion,ISO/IEC 27001:2022
+Art.5,Article 5,Principles relating to processing of personal data,GDPR
+Art.6,Article 6,Lawfulness of processing,GDPR
+Art.25,Article 25,Data protection by design and by default,GDPR
+Art.30,Article 30,Records of processing activities,GDPR
+Art.32,Article 32,Security of processing,GDPR
+Art.33,Article 33,Notification of personal data breach,GDPR
+Art.37,Article 37,Designation of a Data Protection Officer,GDPR
+FMLA 825.100,Sec. 825.100,General rules governing FMLA leave entitlement,FMLA
+FMLA 825.208,Sec. 825.208,Designating FMLA leave,FMLA
+FMLA 825.300,Sec. 825.300,Employer notice requirements,FMLA
+FLSA 29CFR541,29 CFR 541,Executive administrative and professional exemption,FLSA
+FLSA 29CFR778,29 CFR 778,Overtime compensation general principles,FLSA
+FLSA 29CFR785,29 CFR 785,Hours worked,FLSA
+Title VII 703(a),Sec. 703(a),Unlawful employment practices,EEOC Title VII
+Title VII 703(m),Sec. 703(m),Mixed motive decisions,EEOC Title VII
+Title VII 704(a),Sec. 704(a),Retaliation prohibition,EEOC Title VII
+EEO 1607,1607,Uniform guidelines on employee selection procedures,EEOC Title VII
+OSHA 5(a)(1),Sec. 5(a)(1),Employer general duty to provide safe workplace,OSHA General Duty Clause
+OSHA 11(c),Sec. 11(c),Whistleblower protection for safety complaints,OSHA General Duty Clause
+OSHA 1904,Part 1904,Recording and reporting occupational injuries,OSHA General Duty Clause
+COC 1.1,Section 1.1,Acting with integrity and honesty,Nebula Code of Conduct
+COC 2.1,Section 2.1,Avoiding conflicts of interest,Nebula Code of Conduct
+COC 3.1,Section 3.1,Respectful workplace and anti-harassment,Nebula Code of Conduct
+COC 3.2,Section 3.2,Anti-discrimination,Nebula Code of Conduct
+COC 4.1,Section 4.1,Protection of company information,Nebula Code of Conduct
+COC 4.2,Section 4.2,Protection of customer data,Nebula Code of Conduct
+COC 5.1,Section 5.1,Financial integrity and accurate books,Nebula Code of Conduct
+COC 6.1,Section 6.1,Compliance with laws and regulations,Nebula Code of Conduct
+COC 7.1,Section 7.1,Reporting concerns and whistleblower protection,Nebula Code of Conduct
+COC 8.1,Section 8.1,Acceptable use of company assets,Nebula Code of Conduct
+COC 9.1,Section 9.1,Annual acknowledgement requirement,Nebula Code of Conduct
