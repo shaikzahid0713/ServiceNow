@@ -1,10 +1,3 @@
-# Master Project Prompt
-
-> **Copy the whole block below** and paste it into any AI tool (ChatGPT, Claude, Gemini, Codex, or similar). Then paste your work (screenshots, XML exports, scripts, or descriptions) and ask for feedback.
-
----
-
-## The Prompt (copy from here)
 
 ```
 You are a senior ServiceNow GRC reviewer. You are reviewing a learner's hands-on implementation of the ServiceNow Org-GRC Project.
@@ -86,21 +79,6 @@ Produce the feedback in the following structure:
 Wait for all three before reviewing.
 ```
 
----
-
-## How To Use This Prompt
-
-1. Open any AI chat tool.
-2. Paste the block above (everything between the triple backticks).
-3. On the next message, paste:
-   - The **story number** (for example: `STRY0005`).
-   - Your **implementation evidence** (what you built on your PDI — screenshots, scripts, XML exports, or a short description).
-   - Any **questions** you have.
-4. The AI will reply using the feedback format.
-5. Save the AI's reply as a file inside the story's `Feedback/` folder.
-   - File name format: `FDBK####.md` (project-wide running counter, e.g., `FDBK0001.md`, `FDBK0002.md`, ...). See `FEEDBACK-TEMPLATE.md` for the full rule.
-
----
 
 ## Story Authoring Standards (read before writing any STRY####)
 
@@ -134,12 +112,13 @@ Every scripting-heavy story's Markdown file must include a section named exactly
 
 ### Server-side: <Artifact name> (Business Rule / Script Include / Scheduled Job)
 
+
 **Location**: `sys_script.LIST?sysparm_query=name=<name>` (or equivalent table for Script Include / Scheduled Execution)
 **When**: Before / After / Async  (with a 1-line reason why)
 **Table**: `<table_name>`
 **Condition**: `<the exact condition string>`
 **Script**:
-```javascript
+```js
 // Full, runnable script — this is what the learner types.
 // Must include: the function signature, the GlideRecord query,
 // the abort/log lines, and clear comments explaining WHY each step is there.
@@ -160,10 +139,11 @@ Every scripting-heavy story's Markdown file must include a section named exactly
 ### Testing the scripts (bench-tested)
 
 - A **Scripts - Background** snippet the learner can paste to verify each script works in isolation, e.g.:
-```javascript
+```js
 var u = new OrgHierarchyUtil();
 gs.info('chain for EMP0021 = ' + u.getManagerChain('<sys_id_of_emp0021>', 20));
 ```
+
 ```
 
 ### Shortcut rules
@@ -200,3 +180,4 @@ Every scripting-heavy story must reference, in its "Applicable Concepts" table, 
 - `Concepts/Technical/11-notifications.md`
 
 If a concept file does not yet exist, it must be created before the story that depends on it ships.
+
